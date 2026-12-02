@@ -82,6 +82,24 @@
   }
 }
 
+.site-links__indicator {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  z-index: 0;
+  height: 2rem;
+  margin: 0;
+  padding: 0;
+  border-radius: 999px;
+  background: mix($academic-accent, $background-color, 10%);
+  border: 1px solid rgba($academic-accent, .14);
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, width;
+  transition: none;
+}
+
 .site-menu summary, .site-links a, .language-switch {
   color: #000;
 
@@ -103,6 +121,12 @@
   padding: 0 .375rem;
   font-size: .875rem;
   font-weight: 500;
+
+  &[lang="en"] {
+    text-transform: uppercase;
+    letter-spacing: $academic-label-tracking;
+    text-indent: $academic-label-tracking;
+  }
 }
 
 @media (min-width: $large) {
@@ -121,8 +145,30 @@
   }
 
   .site-links {
+    position: relative;
     justify-content: space-between;
-    gap: .625rem;
+    gap: .25rem;
+    margin-inline: -.55rem;
+
+    a {
+      position: relative;
+      z-index: 1;
+      padding: 0 .55rem;
+      border-radius: 999px;
+      transition: color 180ms ease;
+
+      &:hover { color: $academic-accent; }
+    }
+  }
+
+  .site-links--has-indicator {
+    .site-links__indicator { display: block; }
+
+    a[aria-current="location"] {
+      color: $academic-accent;
+      font-weight: 500;
+      text-decoration: none;
+    }
   }
 }
 
@@ -130,8 +176,13 @@
   .masthead__inner-wrap { gap: 1rem; }
   .site-menu { margin-left: calc(64px - 1rem); }
   .site-links {
-    gap: .625rem;
-    a { font-size: .8125rem; }
+    gap: .2rem;
+    margin-inline: -.4rem;
+
+    a {
+      padding: 0 .4rem;
+      font-size: .8125rem;
+    }
   }
 }
 

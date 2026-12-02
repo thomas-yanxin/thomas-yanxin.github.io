@@ -96,6 +96,7 @@ body:has(.home-opening) {
     color: rgba(#1c2f57, .78);
     text-align: center;
     line-height: 1.5;
+    text-wrap: balance;
   }
 
   .home-colophon__motto--zh {
@@ -284,6 +285,7 @@ body:has(.home-opening) {
       font-style: italic;
       font-weight: 400;
       line-height: 1.4;
+      text-wrap: balance;
     }
 
     &.home-opening--leaving {

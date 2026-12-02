@@ -27,8 +27,9 @@
   font-family: $academic-display;
   font-size: 1.6875rem;
   font-weight: $academic-emphasis-weight;
-  letter-spacing: -.01em;
-  line-height: 1.25;
+  letter-spacing: $academic-heading-tracking;
+  line-height: $academic-heading-line-height;
+  text-wrap: balance;
 }
 
 .author__bio {
@@ -39,7 +40,7 @@
   font-style: italic;
   font-weight: 400;
   line-height: 1.45;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 .author__location {

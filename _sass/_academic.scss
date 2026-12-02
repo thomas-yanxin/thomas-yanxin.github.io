@@ -24,7 +24,7 @@ html {
 
 body {
   background: $background-color;
-  line-height: 1.7;
+  line-height: $academic-body-line-height;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -39,6 +39,7 @@ body {
 .section-emoji {
   margin-inline-end: .3em;
   font-size: .8em;
+  letter-spacing: normal;
   vertical-align: .05em;
 }
 
@@ -218,12 +219,12 @@ summary:focus-visible {
   // The page grid owns the shared reading edge for prose, lists, and projects.
   overflow-wrap: break-word;
   font-size: $academic-prose-size;
-  line-height: 1.7;
+  line-height: $academic-body-line-height;
 
   .intro-lead {
     margin-bottom: 1.25rem;
     font-size: 1.125rem;
-    line-height: 1.6;
+    line-height: $academic-body-line-height;
   }
 
   h1, h2 {
@@ -232,8 +233,8 @@ summary:focus-visible {
     font-weight: $academic-heading-weight;
     font-style: normal;
     font-synthesis: none;
-    line-height: 1.25;
-    letter-spacing: -.01em;
+    line-height: $academic-heading-line-height;
+    letter-spacing: $academic-heading-tracking;
     text-wrap: balance;
     padding-bottom: 0;
   }
@@ -263,8 +264,8 @@ summary:focus-visible {
     font-family: $academic-display;
     font-size: 1.1875rem;
     font-weight: $academic-emphasis-weight;
-    line-height: 1.4;
-    text-wrap: pretty;
+    line-height: $academic-heading-line-height;
+    text-wrap: balance;
   }
 
   p { margin: 0 0 $academic-paragraph-gap; text-wrap: pretty; }
@@ -324,8 +325,10 @@ summary:focus-visible {
       font-family: $sans-serif;
       font-size: 1.3125rem;
       font-weight: 600;
-      line-height: 1.5;
+      line-height: $academic-heading-line-height;
     }
+
+    .brand-mark { height: 1.2em; }
 
     .experience-date {
       flex-shrink: 0;
@@ -355,7 +358,7 @@ summary:focus-visible {
     margin: .5rem 0 .75rem;
     padding-left: 1.25rem;
     font-size: $academic-dense-size;
-    line-height: 1.6;
+    line-height: $academic-body-line-height;
   }
   li { padding-left: .25rem; margin-bottom: .625rem; }
   li::marker { color: $academic-muted; font-size: .8em; }
@@ -396,7 +399,7 @@ summary:focus-visible {
       position: relative;
       padding: .75rem 0 .75rem 5.25rem;
       margin: 0;
-      line-height: 1.6;
+      line-height: $academic-body-line-height;
 
       &:first-child { padding-top: 0; }
       &:last-child { padding-bottom: 0; }
@@ -409,7 +412,7 @@ summary:focus-visible {
       font-style: normal;
       font-size: .8125rem;
       font-variant-numeric: tabular-nums;
-      line-height: 1.9693;
+      line-height: 2.0923;
     }
 
     li:first-child > em:first-child { color: $academic-accent; font-weight: 500; }
@@ -425,10 +428,10 @@ summary:focus-visible {
 }
 
 html[lang="en"] {
-  body { line-height: 1.65; }
+  body { line-height: $academic-body-line-height; }
   .page__content {
     font-size: $academic-dense-size;
-    line-height: 1.65;
+    line-height: $academic-body-line-height;
   }
 }
 

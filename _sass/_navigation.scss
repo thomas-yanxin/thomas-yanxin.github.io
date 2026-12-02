@@ -361,6 +361,7 @@
   font-size: $type-size-6;
   font-weight: bold;
   text-transform: uppercase;
+  letter-spacing: $academic-label-tracking;
   border-bottom: 1px solid $border-color;
 }
 
@@ -373,7 +374,7 @@
   font-family: $sans-serif-narrow;
   color: $gray;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: $academic-label-tracking;
   background-color: #fff;
   border: 1px solid $border-color;
   border-radius: $border-radius;

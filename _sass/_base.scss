@@ -13,7 +13,7 @@ body {
   padding-bottom: 0em;
   color: $text-color;
   font-family: $global-font-family;
-  line-height: 1.5;
+  line-height: $academic-body-line-height;
 
   &.overflow--hidden {
     /* when primary navigation is visible, the content in the background won't scroll */
@@ -23,9 +23,10 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   margin: 1em 0 0.5em;
-  line-height: 1.2;
+  line-height: $academic-heading-line-height;
   font-family: $header-font-family;
   font-weight: bold;
+  text-wrap: balance;
 }
 
 h1 {
