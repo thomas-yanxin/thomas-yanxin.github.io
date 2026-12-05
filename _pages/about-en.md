@@ -132,7 +132,7 @@ As of November 2026, SenseMem achieves **state-of-the-art (SOTA) performance**{:
 <p class="experience-date">March 2024 - January 2026</p>
 </header>
 
-I led 0-to-1 R&D and delivery of the **Xinyuan** multimodal and domain foundation model suite, directing a **5–20 person** algorithm and engineering team across multi-source multimodal data curation, **continual pre-training, mid-training, SFT, and RLHF preference alignment**, multidimensional evaluation, and production deployment. Open-source releases in the series have accumulated **20,000+ downloads**{: .key-accent} across <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span> and <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span>.
+I led 0-to-1 R&D and delivery of the **Xinyuan** multimodal and domain foundation model suite, directing a **5–20 person** algorithm and engineering team across multi-source multimodal data curation, **continual pre-training, mid-training, SFT, and RLHF preference alignment**, multidimensional evaluation, and production deployment. Open-source releases in the series have accumulated **20,000+ downloads**{: .key-accent} across <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span> and <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span>, and I was awarded **Cylingo Group's Sole Annual President's Special Award**{: .key-accent} in late 2024.
 
 For psychological support, education, and companionship, I instituted an **eval-driven iteration loop** — translating multi-turn continuity, affective nuance, knowledge grounding, and domain safety into measurable training and evaluation dimensions guided by failure-mode analysis and live user feedback. Base-model selection and sizing systematically balanced domain gains, general capabilities, inference latency, ecosystem tooling, and serving cost.
 
@@ -359,11 +359,12 @@ Dedicated to **open-source community building, university AI education, and indu
 
 ## <span class="section-emoji" aria-hidden="true">🏅</span> Awards & Honors {#awards--honors}
 
-Recipient of **2 National First Prizes**{: .key-accent}, **1 National Silver and 2 National Bronze Awards** in the China International College Students' Innovation ("Internet+") Competition, and flagship ecosystem recognitions including **Baidu PaddlePaddle Developer Expert (PPDE)**, **OpenAtom Active Open Source Contributor**, **Qwen Ambassador**, and **Baidu AIStudio Top 10 Influential Figures**.
+Recipient of **Cylingo Group's 2024 Sole Annual President's Special Award**{: .key-accent}, **2 National First Prizes**{: .key-accent}, **1 National Silver and 2 National Bronze Awards** in the China International College Students' Innovation ("Internet+") Competition, and flagship ecosystem recognitions including **Baidu PaddlePaddle Developer Expert (PPDE)**, **OpenAtom Active Open Source Contributor**, **Qwen Ambassador**, and **Baidu AIStudio Top 10 Influential Figures**.
 
 ### Featured Awards
 
 * **First Prize**, 2025 Synthetic Data Competition, Lingxi AI for Mental Health, with the MindChat team <span class="media-link">\| 📄 [Article](https://www.shobserver.com/wx/detail.do?id=1047568)</span>.
+* **Sole Annual President's Special Award**, 2024 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/cylingo.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Cylingo Group</span>.
 * **Bronze Award**, 2024 China International College Students' Innovation Competition, driver-state monitoring and edge computing project.
 * **Bronze Award**, 2023 China International "Internet+" Innovation Competition, Lingxin Intelligence.
 * **Silver Award**, 2022 China International "Internet+" Innovation Competition, Xiaosheng Technology <span class="media-link">\| 📄 [Article](https://mp.weixin.qq.com/s/EujzF8ubT_1PkoMs3u-qTw)</span>.

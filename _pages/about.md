@@ -134,7 +134,7 @@ redirect_from:
 <p class="experience-date">2024.03 - 2026.01</p>
 </header>
 
-主导 **Xinyuan 系列垂域与多模态大模型**从 0 到 1 研发与交付，统筹 **5–20 人**算法与工程团队，将**领域适配、交互对齐与端云部署约束**纳入统一工程闭环，完整覆盖多源多模态数据治理、**增量预训练、Mid-Training、SFT 与 RLHF 偏好对齐**、多维评测与生产部署。系列开源模型在 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> 累计下载 **2 万+**{: .key-accent}。
+主导 **Xinyuan 系列垂域与多模态大模型**从 0 到 1 研发与交付，统筹 **5–20 人**算法与工程团队，将**领域适配、交互对齐与端云部署约束**纳入统一工程闭环，完整覆盖多源多模态数据治理、**增量预训练、Mid-Training、SFT 与 RLHF 偏好对齐**、多维评测与生产部署。系列开源模型在 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> 累计下载 **2 万+**{: .key-accent}，2024 年底获颁**心言集团年度唯一总裁特别奖**{: .key-accent}。
 
 面向心理支持、教育与陪伴场景，推行 **Eval-Driven 迭代范式**：将**多轮对话连续性、共情表达颗粒度、专业知识依据与领域安全**转化为可量化训练与评价维度，依托失败样本归因与真实用户反馈持续闭环优化；在基座选型与参数规模决策上，系统权衡领域效果、通用能力保持、推理延迟、部署生态与维护成本，确保模型能力与业务交付条件高度对齐。
 
@@ -385,11 +385,12 @@ redirect_from:
 
 ## <span class="section-emoji" aria-hidden="true">🏅</span> Awards & Honors {#awards--honors}
 
-累计斩获**国家级竞赛一等奖 2 项**{: .key-accent}、**中国国际大学生创新大赛（原“互联网+”）全国银奖 1 项与铜奖 2 项**，以及**百度飞桨开发者技术专家（PPDE）、开放原子开源基金会活力开源贡献者、Qwen Ambassador、百度 AIStudio 年度影响力人物 TOP10** 等开源生态核心荣誉。
+获颁**心言集团 2024 年度唯一总裁特别奖**{: .key-accent}，累计斩获**国家级竞赛一等奖 2 项**{: .key-accent}、**中国国际大学生创新大赛（原“互联网+”）全国银奖 1 项与铜奖 2 项**，以及**百度飞桨开发者技术专家（PPDE）、开放原子开源基金会活力开源贡献者、Qwen Ambassador、百度 AIStudio 年度影响力人物 TOP10** 等开源生态核心荣誉。
 
 ### Featured Awards
 
 * 2025 合成数据大赛灵溪 AI for Mental Health 主题赛**一等奖（MindChat 团队）** <span class="media-link">\| 📄 [文章](https://www.shobserver.com/wx/detail.do?id=1047568)</span>
+* 2024 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/cylingo.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">心言集团</span>**年度唯一总裁特别奖**
 * 2024 中国国际大学生创新大赛「人因智能关键技术——非接触集成式驾驶员状态智能检测边缘计算技术」**铜奖**
 * 2023 第 9 届中国国际“互联网+”大学生创新创业大赛「灵心智能」**铜奖**
 * 2022 第 8 届中国国际“互联网+”大学生创新创业大赛「晓声科技」**银奖** <span class="media-link">\| 📄 [文章](https://mp.weixin.qq.com/s/EujzF8ubT_1PkoMs3u-qTw)</span>
