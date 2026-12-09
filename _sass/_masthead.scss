@@ -85,15 +85,14 @@
 .site-links__indicator {
   display: none;
   position: absolute;
-  top: 50%;
+  bottom: .625rem;
   left: 0;
-  z-index: 0;
-  height: 2rem;
+  z-index: 1;
+  height: 2px;
   margin: 0;
   padding: 0;
-  border-radius: 999px;
-  background: mix($academic-accent, $background-color, 10%);
-  border: 1px solid rgba($academic-accent, .14);
+  border-radius: 1px;
+  background: $academic-accent;
   pointer-events: none;
   opacity: 0;
   will-change: transform, width;
@@ -154,7 +153,6 @@
       position: relative;
       z-index: 1;
       padding: 0 .55rem;
-      border-radius: 999px;
       transition: color 180ms ease;
 
       &:hover { color: $academic-accent; }

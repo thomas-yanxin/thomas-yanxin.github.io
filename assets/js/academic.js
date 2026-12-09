@@ -31,7 +31,7 @@
     var springLastTime;
 
     function applyIndicator(x, w) {
-      indicator.style.transform = 'translate3d(' + x.toFixed(3) + 'px, -50%, 0)';
+      indicator.style.transform = 'translate3d(' + x.toFixed(3) + 'px, 0, 0)';
       indicator.style.width = w.toFixed(3) + 'px';
     }
 
@@ -90,8 +90,12 @@
       var linkRect = link.getBoundingClientRect();
       if (linkRect.width <= 0) return;
 
-      springTarget.x = linkRect.left - listRect.left;
-      springTarget.w = linkRect.width;
+      var linkStyle = window.getComputedStyle(link);
+      var padLeft = parseFloat(linkStyle.paddingLeft) || 0;
+      var padRight = parseFloat(linkStyle.paddingRight) || 0;
+
+      springTarget.x = linkRect.left - listRect.left + padLeft;
+      springTarget.w = Math.max(0, linkRect.width - padLeft - padRight);
 
       if (immediate || !hasPositioned || reducedMotion.matches) {
         stopSpring();
