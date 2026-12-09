@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "颜鑫 Xin Yan · Creator · Builder · Researcher"
-excerpt: "颜鑫（Xin Yan），创业者、算法架构师与研究者，专注具身原生多模态基座模型、Agentic Omni-modal ContextOS 与持续人机交互的端到端 Co-design。现任心言机器人高级算法工程师，主导 xyVL 与 SenseMem 研发。"
+excerpt: "颜鑫（Xin Yan），创业者、算法工程师与研究者，专注持续人机交互、具身多模态模型与全模态记忆系统。现任心言机器人高级算法工程师，负责 xyVL 与 SenseMem 研发。"
 lang: zh-CN
 author_profile: true
 redirect_from: 
@@ -17,16 +17,16 @@ redirect_from:
 
 # <span class="section-emoji" aria-hidden="true">👋</span> About Me {#about-me}
 
-我是**颜鑫（Xin Yan）**，创作者、开发者、研究者，本质上是一名**创业者**{: .key-accent}。我长期专注**持续人机交互与具身智能**，以**端到端 Co-design**{: .key-accent} 方法论，将**产品定义、多模态数据与 Rubrics、基座模型后训练、Agentic Harness 与系统评估**闭环打通，把前沿算法转化为可规模化交付的产品能力。
+我是**颜鑫（Xin Yan）**，创作者、开发者、研究者，也是一名**创业者**{: .key-accent}。我专注于持续人机交互与具身智能，通过**端到端协同设计**{: .key-accent}把产品定义、多模态数据与评估标准、模型后训练和系统评测连在一起，让研究落地为可交付的产品。
 {: .intro-lead}
 
-现任**心言机器人高级算法工程师**，负责**机器人算法架构**，主导 **xyVL 具身原生多模态基座模型**及配套的 **xyData** 与 **xyJudge** Rubrics 体系，并发起全模态记忆系统 **SenseMem**，在 MOSAIC 等四项权威记忆基准取得 **SOTA**{: .key-accent}。此前在**心言集团**带领 5–20 人团队主导 **Xinyuan 系列垂域与多模态大模型**研发，累计下载 **2 万+**，其中 **Xinyuan-VL-2B** 登顶 OpenCompass & Hugging Face Open VLM Leaderboard **<4B 参数组第一**{: .key-accent}。更早作为联合创始人创立 **X-D Lab**，开源 **MindChat** 与 **Sunsimiao**。毕业于**华东理工大学自动化专业**。
+我现任心言机器人高级算法工程师，负责机器人算法架构，主导具身多模态基座模型 xyVL 及配套的 xyData 与 xyJudge 体系。我也发起了全模态记忆系统 SenseMem，在 MOSAIC 等四项记忆基准上取得 **SOTA**{: .key-accent}。此前，我在心言集团带领 5 至 20 人团队研发 Xinyuan 系列模型，开源权重累计下载 2 万+，其中 Xinyuan-VL-2B 登顶 OpenCompass 与 Hugging Face Open VLM Leaderboard **<4B 参数组第一**{: .key-accent}。更早之前，我联合创立了 X-D Lab，开源了 MindChat 与 Sunsimiao。我本科毕业于华东理工大学自动化专业。
 
-我的核心研究与工程主线聚焦于 **AI 与人的长期共生交互**：如何通过 **Data–Rubrics–Policy Co-design** 构建面向真实物理环境的具身多模态模型，如何借助 **Agentic Memory 与 Context Engineering** 让智能体在全模态交互中持续更新认知与编排上下文，以及如何通过全双工视听交互与情感智能让技术真正理解人。
+我的研究和工程工作围绕三个问题展开。我联合设计数据、评估标准与策略，训练面向物理环境的具身多模态模型。我通过 Agentic Memory 与 Context Engineering，让智能体在全模态交互中持续更新记忆并组织上下文。我也结合全双工视听交互与情感智能，让系统更准确地理解人。
 
-我的 MBTI 是 **INTJ**。文学塑造了我理解人的颗粒度，也构成了我在情感智能与产品体验判断上的底层直觉。
+我的 MBTI 是 INTJ。长期阅读文学让我对人的细微感受保持敏感，这种直觉也直接影响我对情感智能和产品体验的判断。
 
-作为 **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Datawhale Member](https://mp.weixin.qq.com/s/_I-aNX1lAPV2_eYoS0w_Bg)</span>**、**<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/qwen.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Qwen Ambassador</span>** 与 **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/pku.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">北京大学信班企业导师</span>**，我深度参与开源生态与技术教育。发起及参与的开源项目累计获得 **GitHub 30,000+ Stars**{: .key-accent}，合著清华大学出版社专著 1 部，在 **IEEE TIFS、TCE** 等期刊发表论文多篇，并持续通过**开源共建、课程写作与[公开演讲](#talks-media)**分享一线实践。
+作为 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Datawhale Member](https://mp.weixin.qq.com/s/_I-aNX1lAPV2_eYoS0w_Bg)</span>、<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/qwen.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Qwen Ambassador</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/pku.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">北京大学信班企业导师</span>，我长期参与开源社区和技术教育。我发起和参与的开源项目累计获得 **GitHub 30,000+ Stars**{: .key-accent}。此外，我合著了 1 部清华大学出版社专著，在 IEEE TIFS 与 TCE 等期刊发表了多篇论文，并通过开源项目、技术课程与[公开演讲](#talks-media)分享工程经验。
 
 </section>
 
@@ -36,13 +36,13 @@ redirect_from:
 
 ## <span class="section-emoji" aria-hidden="true">📰</span> News {#news}
 
-* *2026.11* <span class="news-emoji" aria-hidden="true">📺</span> 接受**<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/zhejiang-tv.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">浙江卫视</span>**人物专访，分享 AI 具身与情感交互一线实践 <span class="media-link">\| 🎬 [视频](http://wap.cztv.com/tv/35/2991249.html)</span>。
-* *2026.08* <span class="news-emoji" aria-hidden="true">🔥</span> 获 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelbest.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">面壁智能</span> & <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openbmb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenBMB</span> 社区「**火种说**」深度专题报道，解析 **YRobot 全双工全模态桌面陪伴机器人**{: .key-accent}工程实践 <span class="media-link">\| 📄 [文章](https://mp.weixin.qq.com/s/8pZUlvvhBve3G9CBNt_Q3Q)</span>。
-* *2026.05* <span class="news-emoji" aria-hidden="true">📖</span> 合著专著《LangChain 大模型应用开发：从入门到实践》由**清华大学出版社**{: .key-accent}正式出版（周涛、薛栋、**颜鑫** 编著）。
-* *2026.01* <span class="news-emoji" aria-hidden="true">🏆</span> **MindChat** 团队斩获 2025 合成数据大赛灵溪 AI for Mental Health 主题赛**一等奖**{: .key-accent} <span class="media-link">\| 📄 [文章](https://www.shobserver.com/wx/detail.do?id=1047568)</span>。
-* *2025.09* <span class="news-emoji" aria-hidden="true">🎤</span> 受邀登台 2025 年<span class="brand-token"><img class="brand-logo brand-logo--wordmark" src="/images/logos/apsara-wordmark.png" alt="" aria-hidden="true" width="386" height="38" loading="lazy" decoding="async"><span class="visually-hidden">云栖大会</span></span>「做 AI，Z 世代不一样！」分论坛担任 **Speaker** <span class="media-link">\| 🎬 [视频](https://yunqi.aliyun.com/2025/session?agendaId=6012)</span>。
-* *2025.07* <span class="news-emoji" aria-hidden="true">🥉</span> 荣获 2024 年中国国际大学生创新大赛**全国铜奖**。
-* *2025.07* <span class="news-emoji" aria-hidden="true">🎧</span> 接受 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">通义实验室</span> × <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">魔搭 ModelScope</span> 联合深度专访，探讨情感智能、评估驱动迭代与文学对 AI 产品直觉的影响 <span class="media-link">\| 🎧 [播客](https://www.xiaoyuzhoufm.com/episode/6878c7f5a9dec92500c5c93e)</span>。
+* *2026.11* <span class="news-emoji" aria-hidden="true">📺</span> 接受 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/zhejiang-tv.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">浙江卫视</span> 人物专访，分享具身智能与情感交互的工程实践 <span class="media-link">\| 🎬 [视频](http://wap.cztv.com/tv/35/2991249.html)</span>。
+* *2026.08* <span class="news-emoji" aria-hidden="true">🔥</span> 获 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelbest.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">面壁智能</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openbmb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenBMB</span> 社区「火种说」专题报道，介绍 **YRobot 全双工全模态桌面陪伴机器人**{: .key-accent}的研发实践 <span class="media-link">\| 📄 [文章](https://mp.weixin.qq.com/s/8pZUlvvhBve3G9CBNt_Q3Q)</span>。
+* *2026.05* <span class="news-emoji" aria-hidden="true">📖</span> 合著专著《LangChain 大模型应用开发：从入门到实践》由**清华大学出版社**{: .key-accent}出版（周涛、薛栋、**颜鑫** 编著）。
+* *2026.01* <span class="news-emoji" aria-hidden="true">🏆</span> 与 MindChat 团队获 2025 合成数据大赛灵溪 AI for Mental Health 主题赛**一等奖**{: .key-accent} <span class="media-link">\| 📄 [文章](https://www.shobserver.com/wx/detail.do?id=1047568)</span>。
+* *2025.09* <span class="news-emoji" aria-hidden="true">🎤</span> 受邀在 2025 年 <span class="brand-token"><img class="brand-logo brand-logo--wordmark" src="/images/logos/apsara-wordmark.png" alt="" aria-hidden="true" width="386" height="38" loading="lazy" decoding="async"><span class="visually-hidden">云栖大会</span></span>「做 AI，Z 世代不一样！」分论坛担任 Speaker <span class="media-link">\| 🎬 [视频](https://yunqi.aliyun.com/2025/session?agendaId=6012)</span>。
+* *2025.07* <span class="news-emoji" aria-hidden="true">🥉</span> 获 2024 年中国国际大学生创新大赛全国铜奖。
+* *2025.07* <span class="news-emoji" aria-hidden="true">🎧</span> 接受 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">通义实验室</span> × <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">魔搭 ModelScope</span> 联合专访，讨论情感智能、评估驱动的模型迭代以及文学对产品判断的影响 <span class="media-link">\| 🎧 [播客](https://www.xiaoyuzhoufm.com/episode/6878c7f5a9dec92500c5c93e)</span>。
 {: .news-list role="list"}
 
 </section>
@@ -69,17 +69,17 @@ redirect_from:
 </figure>
 <div class="paper-box-text" markdown="1">
 
-负责**心言机器人**核心算法架构，主导构建 **Data–Rubrics–Model Co-design**{: .key-accent} 具身研发闭环，统筹具身原生多模态基座模型 **xyVL**、全流程自动化多模态数据引擎 **xyData** 与统一具身 **Rubrics System：xyJudge**。三者围绕具身环境理解、空间推理、安全对齐、导航与规划深度协同：xyData 精确塑形训练分布，xyJudge 将质量标准与具身任务目标转化为可执行评价规约，xyVL 通过多阶段多模态后训练兑现物理世界任务能力。
+我负责心言机器人的核心算法架构，围绕**数据、评估标准与模型协同设计**{: .key-accent}构建具身研发体系，涵盖多模态基座模型 xyVL、自动化数据引擎 xyData 和统一评估体系 xyJudge。三者共同服务于具身环境理解、空间推理、安全对齐、导航与规划。xyData 控制训练数据分布，xyJudge 将质量门控与任务要求写成可执行的评估标准，xyVL 通过多阶段后训练将这些要求转化为模型能力。
 
-**xyData｜全流程自动化多模态数据治理引擎。** 系统整合 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span>、<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/github.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">GitHub</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> 等平台 **50+ 开源数据集、约 4500 万条原始样本**，横跨文本、图像、视频、机器人操作与自动驾驶。经自动化接入、Schema 统一、质量门控与难度分层，提炼 **1800 万条高信噪比精选样本**{: .key-accent}；并按任务分布、难度梯度与模型适配性设计分阶段 **Data Mixture**，定向驱动 SFT、Distillation 与 RL 训练。
+**xyData** 是自动化多模态数据引擎。它整合了 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span>、<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/github.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">GitHub</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> 上 50+ 个开源数据集、约 4500 万条原始样本，覆盖文本、图像、视频、机器人操作和自动驾驶。系统经过自动接入、Schema 统一、质量过滤和难度分层，筛选出 **1800 万条高质量样本**{: .key-accent}，并按任务分布和难度梯度生成分阶段数据配比，用于 SFT、蒸馏与强化学习训练。
 
 </div>
 </div>
 <div class="paper-box-text" markdown="1">
 
-**xyJudge｜统一具身 Rubrics System。** 将数据质量门控与具身任务规范抽象为结构化 **Rubrics**，融合确定性启发式规则与 **Model-as-a-Judge** 自动裁判。规则侧严格校验长度、语种、重复与 Schema 合规性；模型侧基于 **Qwen3.6-35B-A3B** 对质量、难度、冗余度、复杂度与连贯性进行多维结构化打标。借助异步高并发与断点续传机制，支撑**千万级样本**的高吞吐自动化评估与标注，为 xyData 筛选与后训练配比提供统一、可复现的评价基线。
+**xyJudge** 是面向具身任务的统一 Rubrics 评估体系，结合了确定性规则与 Model-as-a-Judge 自动打分。规则侧校验长度、语种、重复率与 Schema 合规性。模型侧使用 Qwen3.6-35B-A3B，从质量、难度、冗余度、复杂度与连贯性五个维度进行结构化打标。系统支持异步高并发与断点续传，可处理千万级样本，为 xyData 筛选和后训练数据配比提供可复现的基线。
 
-**xyVL｜具身原生多模态基座模型。** 以 **Qwen3.5** 为基座，搭建 **SFT → On-Policy Distillation（OPD）→ GRPO**{: .key-accent} 三阶段多模态 **Post-Training** 管线：SFT 完成指令与具身任务对齐；OPD 引入 **Qwen3.5-27B** 作为教师模型，直接在学生自身生成的 On-Policy 轨迹上施加监督以消除分布偏移；GRPO 围绕推理、安全、导航与规划设计任务奖励。后训练全程与 xyData 配比策略、xyJudge 评价规约协同迭代，夯实具身环境感知与规划决策底座。
+**xyVL** 是基于 Qwen3.5 的具身多模态基座模型，采用 **SFT、On-Policy Distillation（OPD）与 GRPO**{: .key-accent} 三阶段后训练流程。SFT 建立指令遵循与基础具身任务能力。OPD 使用 Qwen3.5-27B 作为教师模型，直接在学生模型生成的 On-Policy 轨迹上监督学习，消除分布偏移。GRPO 针对推理、安全、导航与规划设计任务奖励。整个后训练阶段与 xyData 的数据配比和 xyJudge 的评估标准同步迭代。
 
 </div>
 </div>
@@ -88,7 +88,7 @@ redirect_from:
 <h4 class="project-title"><span class="brand-mark"><img class="brand-logo brand-logo--project brand-logo--sensemem" src="/images/logos/sensemem.png" alt="" aria-hidden="true" width="30" height="30" loading="lazy" decoding="async"></span> <a href="https://github.com/SenseMem/SenseMem">SenseMem：Agentic Omni-modal ContextOS</a></h4>
 <div class="paper-box-text" markdown="1">
 
-发起并架构 **SenseMem**，打造面向长期交互的**全模态记忆与上下文操作系统（Agentic Omni-modal ContextOS）**{: .key-accent}，为 **Personal Agent、Agentic Harness 与具身交互系统**提供持久记忆与 **Context Engineering** 底座。系统将文本、图像、音频与视频中的持续交互经验转化为可演化、可溯源的动态记忆，围绕 **3S** 架构原则设计：**Smarter**（以全生命周期记忆形成、认知修正与精准召回编排任务上下文）、**Swifter**（可组合模型后端与多协议无缝接入）、**Stronger**（面向端云多样部署环境优化跨模态、跨任务泛化表现）。
+我发起并架构了 **SenseMem**，这是一个面向长期交互的**全模态记忆与上下文操作系统（Agentic Omni-modal ContextOS）**{: .key-accent}，为个人智能体、Agentic Harness 与具身系统提供持久记忆和 Context Engineering 能力。它将文本、图像、音频与视频中的交互记录转化为可更新、可溯源的记忆。系统围绕 3S 原则设计：Smarter 关注记忆形成、认知修正与按需召回，Swifter 关注可组合的模型后端与多协议接入，Stronger 关注端云部署下的跨模态与跨任务泛化。
 
 </div>
 <div class="project-row">
@@ -98,7 +98,7 @@ redirect_from:
 </figure>
 <div class="paper-box-text" markdown="1">
 
-主导 **Memory Kernel** 核心架构与实现，建立覆盖文本、图像、音频、视频及其有序组合的统一内容契约，坚持 **Source-first** 分层设计——严格分离不可变原始观察与派生知识。内核以身份、时空、证据链与版本血缘约束记忆演化，按需编排模型执行 Memory Formation，并通过可审计、可回滚的 **Consolidation、Correction、Reinforcement 与可逆 Forgetting** 机制随新观察持续自我更新。
+我负责 Memory Kernel 的核心架构与实现。内核为文本、图像、音频、视频及其有序组合定义了统一的内容契约，并采用 Source-first 分层设计，将不可变的原始观察与派生知识严格分离。记忆演化受身份、时空、证据链与版本血缘约束。内核按需调用模型完成记忆形成，并通过可审计、可回滚的合并、修正、强化与可逆遗忘机制，随新观察持续更新状态。
 
 </div>
 </div>
@@ -109,18 +109,18 @@ redirect_from:
 </figure>
 <div class="paper-box-text" markdown="1">
 
-**Hybrid Retrieval** 深度融合 Dense Retrieval、Lexical Search、时空与人物实体约束及可选 Semantic Reranking，精准召回任务关联记忆。**Context Compiler** 在严格的条目、字符与媒体预算内动态编排记忆、原始媒体与证据闭包，并显式标示认知冲突与信息缺口，为 Host Agent 的可靠推理与有据回答提供高密度上下文。
+Hybrid Retrieval 结合稠密检索、词法检索、时空与人物实体约束以及可选的语义重排，召回与当前任务相关的记忆。Context Compiler 在严格的条目数、字符数和媒体预算内，动态编排记忆、原始媒体与证据链，并显式标出认知冲突与信息缺口，帮助宿主智能体给出有依据的回答。
 
 </div>
 </div>
 <div class="paper-box-text" markdown="1">
 
-底层由 **SQLite 与原生媒体**保障权威状态持久化，配合可随时重建的 **Zvec** 索引；通过强类型契约解耦本地与远程 Embedding、生成、语音、视觉及记忆处理模型，并经由共享内核的 **SDK、REST、MCP 与 CLI** 统一接口与宿主 Agentic Harness 的目标、调度及动作闭环对接。
+底层使用 SQLite 与原始媒体文件保存主状态，并配合可随时重建的 Zvec 索引。系统通过强类型接口解耦本地与远程的 Embedding、生成、语音、视觉及记忆处理模型。SDK、REST API、MCP 与 CLI 共享同一内核，直接对接宿主 Agentic Harness 的目标、调度与执行流程。
 
 </div>
 <div class="paper-box-text" markdown="1">
 
-截至 2026 年 11 月，SenseMem 在 **MOSAIC、Mem-Gallery、ATM-Bench、LoCoMo-Refined** 四项权威记忆基准上全面取得 **SOTA**{: .key-accent}：覆盖全模态跨会话记忆（**MOSAIC**）、视觉个性化记忆与图像关联对话（**Mem-Gallery**）、邮件、图像与视频等异构个人档案检索推理（**ATM-Bench**）以及多会话长期对话记忆（**LoCoMo-Refined**），系统验证了其在全模态交互、个人媒体与长程对话场景下的领先实力。
+截至 2026 年 11 月，SenseMem 在 MOSAIC、Mem-Gallery、ATM-Bench 与 LoCoMo-Refined 四项记忆基准上取得 **SOTA**{: .key-accent}。这四项基准分别评测全模态跨会话记忆（MOSAIC）、视觉个性化记忆与图像关联对话（Mem-Gallery）、含邮件、图像与视频的异构个人档案检索推理（ATM-Bench），以及多会话长期对话记忆（LoCoMo-Refined）。
 
 </div>
 </div>
@@ -134,15 +134,15 @@ redirect_from:
 <p class="experience-date">2024.03 - 2026.01</p>
 </header>
 
-主导 **Xinyuan 系列垂域与多模态大模型**从 0 到 1 研发与交付，统筹 **5–20 人**算法与工程团队，将**领域适配、交互对齐与端云部署约束**纳入统一工程闭环，完整覆盖多源多模态数据治理、**增量预训练、Mid-Training、SFT 与 RLHF 偏好对齐**、多维评测与生产部署。系列开源模型在 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> 累计下载 **2 万+**{: .key-accent}，2024 年底获颁**心言集团年度唯一总裁特别奖**{: .key-accent}。
+我主导了 Xinyuan 系列垂域与多模态大模型的研发与交付，带领 5 至 20 人的算法与工程团队，负责多源数据治理、增量预训练、Mid-Training、SFT、RLHF 偏好对齐、评测与生产部署。系列开源模型在 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> 累计下载 **2 万+**{: .key-accent}。2024 年底，我获得**心言集团年度唯一总裁特别奖**{: .key-accent}。
 
-面向心理支持、教育与陪伴场景，推行 **Eval-Driven 迭代范式**：将**多轮对话连续性、共情表达颗粒度、专业知识依据与领域安全**转化为可量化训练与评价维度，依托失败样本归因与真实用户反馈持续闭环优化；在基座选型与参数规模决策上，系统权衡领域效果、通用能力保持、推理延迟、部署生态与维护成本，确保模型能力与业务交付条件高度对齐。
+面向心理支持、教育与陪伴场景，我建立了评估驱动的迭代流程。团队将多轮对话连续性、共情表达、专业知识依据与领域安全拆解为可量化的训练与评测指标，再根据失败样本归因和真实用户反馈持续改进。选择基座模型和参数规模时，我同时权衡垂域效果、通用能力保持、推理延迟、部署生态与维护成本。
 
 代表性成果：
 
-* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/xinyuan.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Xinyuan-VL-2B](https://huggingface.co/Cylingo/Xinyuan-VL-2B)</span>：面向端侧视觉理解场景，基于 Qwen2-VL-2B-Instruct 以 **500 万+ 多模态样本**开展 Vision-Language Post-Training，2024 年 9 月登顶 OpenCompass & Hugging Face Open VLM Leaderboard **<4B 参数组第一**{: .key-accent}。相关成果见[魔搭开发者共创会记录](https://developer.aliyun.com/article/1664742)。
-* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/xinyuan.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Xinyuan-LLM-14B-0428](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428)</span>：基于 Qwen3-14B-Base，融合 **100K+ 心理对话与 1M+ 医疗语料**完成领域适配与后训练，开源完整模型权重与私有化部署方案。
-* 受邀在**<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">魔搭 ModelScope</span> 开发者共创会**作主题分享《开源技术驱动下的泛心理服务与 AI 普惠实践之路》，并参与[<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">通义实验室</span> × 魔搭社区深度专访](https://mp.weixin.qq.com/s/a16sWs_QPtvoeY4J5eexTg)，系统阐述垂域模型选型、评估闭环、个性化与端侧部署的一线权衡。
+* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/xinyuan.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Xinyuan-VL-2B](https://huggingface.co/Cylingo/Xinyuan-VL-2B)</span>：面向端侧视觉理解，基于 Qwen2-VL-2B-Instruct 使用 500 万+ 多模态样本进行后训练，2024 年 9 月在 OpenCompass 与 Hugging Face Open VLM Leaderboard 排名 **<4B 参数组第一**{: .key-accent}。详情见[魔搭开发者共创会记录](https://developer.aliyun.com/article/1664742)。
+* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/xinyuan.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Xinyuan-LLM-14B-0428](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428)</span>：基于 Qwen3-14B-Base，使用 100K+ 心理对话与 1M+ 医疗语料完成领域适配与后训练，开源了完整权重和私有化部署方案。
+* 受邀在 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">魔搭 ModelScope</span> 开发者共创会分享《开源技术驱动下的泛心理服务与 AI 普惠实践之路》，并参与 [<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">通义实验室</span> × 魔搭社区专访](https://mp.weixin.qq.com/s/a16sWs_QPtvoeY4J5eexTg)，讨论垂域模型选型、评估循环、个性化与端侧部署中的工程取舍。
 
 </div>
 
@@ -161,15 +161,15 @@ redirect_from:
 </figure>
 <div class="paper-box-text" markdown="1">
 
-**MindChat** 源于与导师关于家人陪伴的真实探讨，成长为面向**心理对话与医疗知识**的开源垂域大模型矩阵。作为 **X-D Lab 联合创始人**，我主导**核心模型后训练**，并与团队协同完成百万级领域语料构建、评测体系搭建与应用集成。
+MindChat 源于我与导师关于家人陪伴的一次讨论，后来发展为面向心理对话与医疗知识的开源垂域模型系列。作为 X-D Lab 联合创始人，我负责核心模型后训练，并与团队一起完成百万级领域语料构建、评测体系搭建和应用集成。
 
 </div>
 </div>
 <div class="paper-box-text" markdown="1">
 
-围绕心理与医疗场景的领域语料治理、**Domain Adaptation 与 Instruction Tuning**，系统训练多轮共情回应与苏格拉底式问询能力，并同步探索多轮对话中的 **Retrieval、Memory 与 Context Management**。团队基于百万级语料构建覆盖多参数规模（0.5B–14B）的开源模型与英文心理评测模型，以对话连续性、知识依据与领域适用性驱动持续迭代。
+围绕心理与医疗场景的语料治理、领域适配与指令微调，我训练了模型的多轮共情回应和苏格拉底式问询能力，同时探索了多轮对话中的检索、记忆与上下文管理。团队基于百万级语料构建了 0.5B 至 14B 的多尺寸开源模型，以及一个英文心理评测模型，以对话连续性、知识依据与领域适用性指导迭代。
 
-开源发布 [MindChat](https://github.com/X-D-Lab/MindChat) 与 [Sunsimiao](https://github.com/X-D-Lab/Sunsimiao) 全套模型权重、推理示例与私有化部署方案，获科学网、机器之心与通义千问官方报道，团队后续凭借 MindChat 荣获 2025 合成数据大赛灵溪 AI for Mental Health 主题赛一等奖。这一阶段沉淀的对话评估与上下文治理经验，直接演化为后续 **SenseMem** Agentic Memory 系统的核心设计脉络。
+我们开源了 [MindChat](https://github.com/X-D-Lab/MindChat) 与 [Sunsimiao](https://github.com/X-D-Lab/Sunsimiao) 的模型权重、推理示例与私有化部署方案，获科学网、机器之心与通义千问官方报道。团队后来凭借 MindChat 获得 2025 合成数据大赛灵溪 AI for Mental Health 主题赛一等奖。这一阶段在对话评估与上下文管理上的经验，直接影响了后来 SenseMem 的设计。
 
 </div>
 </div>
@@ -191,11 +191,11 @@ redirect_from:
 
 ### <span class="brand-mark"><img class="brand-logo brand-logo--project" src="/images/logos/fatebridge.png" alt="" aria-hidden="true" width="24" height="24" loading="lazy" decoding="async"></span> [FateBridge](https://github.com/thomas-yanxin/FateBridge) {#fatebridge}
 
-发起并研发 **FateBridge**，面向 **Agentic Harness** 构建确定性**本地领域计算引擎（Domain Computation Engine）**。针对大模型在复杂历法与符号推理中易产生幻觉的痛点，将传统术数与占星体系编码为具备严格输入输出契约的可验证工具，使 Agent 基于精确计算结果展开可溯源解释。
+我发起并开发了 FateBridge，这是一个面向 Agentic Harness 的本地确定性领域计算引擎。大模型在复杂历法和符号推演中容易出错。FateBridge 将传统术数与占星规则编码为具有严格输入输出契约的工具，让智能体基于准确的计算结果生成可溯源的解释。
 
-系统集成八字、紫微斗数、西方星盘等 **92 个 MCP 工具**{: .key-accent}，并同步提供 **CLI 与 REST API**。通过统一 **Tool Catalog**、强 Schema 校验与共享执行层复用领域服务与计算内核，输出结构化结果并原生支持按 Token 与内容预算交付。
+引擎包含八字、紫微斗数、西方星盘等 **92 个 MCP 工具**{: .key-accent}，同时提供 CLI 与 REST API。系统通过统一的 Tool Catalog、强 Schema 校验和共享执行层复用领域服务与计算内核，输出结构化结果，并支持按 Token 和内容预算裁剪响应。
 
-计算内核深度攻克**历法与节气边界、时区与真太阳时换算、规则来源标注及多流派差异**，建立算法回归测试、独立参考对账与跨接口一致性校验体系，确保 Agent 每一次推演都可锚定具体输入条件与规则出处。
+计算内核处理历法与节气边界、时区与真太阳时换算、规则来源标注以及多流派差异。我们建立了算法回归测试、独立参考对账与跨接口一致性校验，确保智能体的每次推演都能回溯到具体的输入条件和规则出处。
 
 </div>
 
@@ -203,11 +203,11 @@ redirect_from:
 
 ### <span class="brand-mark"><span class="project-emoji" aria-hidden="true">📖</span></span> <span class="project-label">QianYe（亲百问）</span> {#qianye}
 
-主导**亲百问**产品定义与全栈微信小程序研发，围绕 **Family Memory & Collaborative Storytelling** 打造以人为中心的公益 AI 家庭记忆产品。以老照片、物件与声音为叙事触发器，将家庭成员的异步口述整理为可跨代共读的家庭记忆手帐。
+我负责亲百问的产品定义和全栈微信小程序开发。这是一款面向家庭记忆与协作叙事的公益 AI 产品，用老照片、物件和声音引出回忆，将家人的异步口述整理成可跨代共读的家庭记忆手帐。
 
-采用原生微信小程序、CloudBase 云函数与共享业务模块，将录音、异步 ASR 转写与可选 LLM 润色融入“**讲述 → 核对 → 入册**”人机协作闭环；通过分段保存、草稿恢复、适老化大字与清晰状态反馈，确保长辈在真实使用中可随时中断、无负担续写。
+系统基于原生微信小程序、CloudBase 云函数和共享业务模块构建，将录音、异步 ASR 转写与可选的 LLM 润色串成“讲述、核对、入册”的协作流程。分段保存、草稿恢复、适老化大字和清晰的状态提示，让长辈可以随时暂停并在之后继续，不必担心内容丢失。
 
-产品坚持**讲述者的表达自主权与家庭隐私边界**：完整保留原声、原图与原始转写，支持原文直接入册或由本人逐字核对 AI 润色版本；通过家庭空间与精细化邀请权限管理，让每一段记忆的表达方式与分享范围始终由讲述者和家人共同决定。
+产品保护讲述者的表达自主权与家庭隐私。系统完整保留原声、原图和原始转写，讲述者可以直接发布原文，也可以逐字核对 AI 润色后的版本。家庭空间和精细的邀请权限让表达方式和分享范围始终由讲述者与家人决定。
 
 </div>
 
@@ -219,15 +219,15 @@ redirect_from:
 </figure>
 <div class="paper-box-text" markdown="1">
 
-创立并推出 **ColugoMum**，统筹**项目管理、视觉算法适配与端侧前端研发**，构建基于 **Image Retrieval** 的云边端智能零售结算系统。以可动态扩展的商品特征检索库替代传统闭集分类，精准应对细粒度相似包装与高频上新的动态 SKU 目录。
+我创立了 ColugoMum，负责项目管理、视觉算法适配与端侧前端开发。这套云边端智能零售结算系统基于图像检索，用可动态扩展的商品特征库替代闭集分类，解决相似包装区分和 SKU 高频上新的问题。
 
 </div>
 </div>
 <div class="paper-box-text" markdown="1">
 
-基于 **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">PP-ShiTu</span>** 完成数据构建、轻量化检索模型调优与云边端全链路集成。支持新商品**免重训增量入库**，并围绕小样本、相似包装区分与端侧低延迟推理协同优化模型、特征库与交互方案。
+基于 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">PP-ShiTu</span>，我完成了数据集构建、轻量化检索模型调优和云边端链路集成。新商品可直接增量入库，无需重新训练模型。整个方案同时兼顾小样本识别、相似包装区分与端侧低延迟推理。
 
-项目斩获 **2022 年第 24 届中国机器人及人工智能大赛全国一等奖**{: .key-accent}，受邀亮相 **Baidu Wave Summit 2021+**，并沉淀为 **IEEE CISCE [论文](https://ieeexplore.ieee.org/document/9851085)**、授权实用新型专利、软件著作权、开源代码与飞桨官方产业教学范例。方法与实验详见[技术文章](https://developer.cloud.tencent.com/article/2146677)。
+项目获得 **2022 年第 24 届中国机器人及人工智能大赛全国一等奖**{: .key-accent}，受邀在 Baidu Wave Summit 2021+ 展示，并产出了 IEEE CISCE [论文](https://ieeexplore.ieee.org/document/9851085)、1 项授权实用新型专利、1 项软件著作权、开源代码与飞桨官方产业教学范例。方法与实验细节见[技术文章](https://developer.cloud.tencent.com/article/2146677)。
 
 </div>
 </div>
@@ -236,11 +236,11 @@ redirect_from:
 
 ### <span class="brand-mark"><span class="project-emoji" aria-hidden="true">💬</span></span> [欧小鹏 OXiaoPeng](https://github.com/thomas-yanxin/OXiaoPeng) {#oxiaopeng}
 
-创立并推出**欧小鹏**，是大模型应用早期面向微信社群的 **Multi-Model Conversational & Generative AI Agent**。从社群广告治理、迎新与 FAQ 问答起步，率先将 ERNIE、PanGu、Yuan、ChatYuan、ChatGPT 与 Text-to-Image 能力编排进真实社群日常交互，产品需求与命名均由开源社区共创。
+我创立了欧小鹏，这是大模型早期面向微信社群的多模型对话与生成式 AI Agent。它从广告治理、迎新和 FAQ 问答起步，陆续将 ERNIE、PanGu、Yuan、ChatYuan、ChatGPT 与文生图能力接入真实的社群日常，产品需求和名称都来自开源社区共创。
 
-独立负责**多模型 API 编排、功能迭代与线上高可用维护**，持续应对上游接口变更、依赖适配与文生图服务故障恢复，在早期探索阶段实现了生成式 AI 应用在真实高频社群中的长期稳定运行。
+我独立负责多模型 API 编排、功能迭代和线上运维，处理上游接口变更、依赖适配与文生图服务故障恢复，保障应用在高频社群中的长期稳定运行。
 
-早期服务多个 AI 开源社群，累计直接用户 **2,000+**、间接覆盖 **20,000+**{: .key-accent}；荣获 **2022 年<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">启智社区</span>优秀孵化项目奖**，并入围 **2023 年奇绩创坛春季创业营（S23）面试**{: .key-accent}。成长记录见[《2022，我与启智》](https://www.cnblogs.com/thomas-yanxin/p/17067454.html)。
+项目服务了多个 AI 开源社群，累计直接用户 2,000+，间接覆盖 **20,000+**{: .key-accent} 人。它获得 2022 年 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">启智社区</span> 优秀孵化项目奖，并入围 **2023 年奇绩创坛春季创业营（S23）面试**{: .key-accent}。更多记录见[《2022，我与启智》](https://www.cnblogs.com/thomas-yanxin/p/17067454.html)。
 
 </div>
 
@@ -252,7 +252,7 @@ redirect_from:
 
 ## <span class="section-emoji" aria-hidden="true">📚</span> Publications & IP {#publications--ip}
 
-累计合著专著 **1 部**（清华大学出版社）、在 **IEEE TIFS、TCE 与 CISCE**{: .key-accent} 等国际期刊与会议发表论文多篇，获授权**实用新型专利 1 项、软件著作权 3 项**；完整发表记录见 [Google Scholar](https://scholar.google.com/citations?user=WYuXNL0AAAAJ&hl=zh-CN)。
+我合著了 1 部专著（清华大学出版社），在 **IEEE TIFS、TCE 与 CISCE**{: .key-accent} 等期刊与会议发表了多篇论文，拥有 1 项授权实用新型专利和 3 项软件著作权。完整发表记录见 [Google Scholar](https://scholar.google.com/citations?user=WYuXNL0AAAAJ&hl=zh-CN)。
 
 ### Book
 
@@ -287,26 +287,26 @@ redirect_from:
 
 ## <span class="section-emoji" aria-hidden="true">🎙️</span> Talks & Media {#talks--media}
 
-受邀在**云栖大会、魔搭社区、百度飞桨、Datawhale** 等一线技术大会与开发者平台分享**多模态模型选型、评估闭环与 Agent 应用架构**；多次获**浙江卫视、通义实验室 × 魔搭社区、面壁智能 × OpenBMB、Founder Park、科学网**等权威媒体深度专访，探讨具身全双工交互、情感智能与人文视角如何反哺 AI 系统设计。
+我曾在云栖大会、魔搭社区、百度飞桨与 Datawhale 等平台分享多模态模型选型、评估迭代与 Agent 架构实践。浙江卫视、通义实验室 × 魔搭社区、面壁智能 × OpenBMB、Founder Park 与科学网等媒体曾报道我在全双工交互、情感智能与产品设计上的工作。
 
 ### Invited Talks
 
 * *2025.09*：2025 年<span class="brand-token"><img class="brand-logo brand-logo--wordmark" src="/images/logos/apsara-wordmark.png" alt="" aria-hidden="true" width="386" height="38" loading="lazy" decoding="async"><span class="visually-hidden">云栖大会</span></span>「做 AI，Z 世代不一样！」分论坛，Speaker <span class="media-link">\| 🎬 [视频](https://yunqi.aliyun.com/2025/session?agendaId=6012)</span>。
 * *2025.05*：<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">魔搭 ModelScope</span> 开发者共创会，《开源技术驱动下的泛心理服务与 AI 普惠实践之路》。
-* *2023.06*：<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">飞桨 PaddlePaddle</span> 大模型应用开发课，《全流程构建智能文档查询助手》 <span class="media-link">\| 🎬 [视频](https://www.bilibili.com/video/BV18h4y1d77H/)</span>
-* *2023.05*：<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Datawhale</span> AIGC 主题学习，《基于 LangChain 和 ChatGLM-6B 构建本地知识库自动问答应用》 <span class="media-link">\| 🎬 [视频](https://www.bilibili.com/video/BV11N411y7dT/)</span>
-* *2022.04*：<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">飞桨</span>产业实践范例库，商品识别产业应用实战 <span class="media-link">\| 🎬 [视频](https://www.bilibili.com/video/BV1Fu411y7co/)</span>
+* *2023.06*：<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">飞桨 PaddlePaddle</span> 大模型应用开发课，《全流程构建智能文档查询助手》 <span class="media-link">\| 🎬 [视频](https://www.bilibili.com/video/BV18h4y1d77H/)</span>。
+* *2023.05*：<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Datawhale</span> AIGC 主题学习，《基于 LangChain 和 ChatGLM-6B 构建本地知识库自动问答应用》 <span class="media-link">\| 🎬 [视频](https://www.bilibili.com/video/BV11N411y7dT/)</span>。
+* *2022.04*：<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">飞桨</span>产业实践范例库，商品识别产业应用实战 <span class="media-link">\| 🎬 [视频](https://www.bilibili.com/video/BV1Fu411y7co/)</span>。
 
 ### Media Coverage
 
 * **火种说｜从“能听能看”到“共情响应”：一个算法工程师的全双工机器人探索** <span class="media-link">\| 📄 [文章](https://mp.weixin.qq.com/s/8pZUlvvhBve3G9CBNt_Q3Q)</span><br>
-  深度复盘 **YRobot** 全双工桌面陪伴机器人实践，围绕端侧本地部署的 **MiniCPM-o 4.5**，拆解视听同步、实时打断（Barge-in）、回声消除与具身动作协同如何构建自然共情交互。
+  复盘 YRobot 全双工桌面陪伴机器人的研发过程，介绍基于端侧部署的 MiniCPM-o 4.5 如何协同视听同步、实时打断（Barge-in）、回声消除与身体动作。
 * **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">通义实验室</span> × <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">魔搭社区</span>｜写代码，也写情绪** <span class="media-link">\| 📄 [文章](https://mp.weixin.qq.com/s/a16sWs_QPtvoeY4J5eexTg)</span> <span class="media-link">\| 🎬 [视频](https://www.bilibili.com/video/BV1GVgNzLEHs/)</span> <span class="media-link">\| 🎧 [播客](https://www.xiaoyuzhoufm.com/episode/6878c7f5a9dec92500c5c93e)</span>（47:52）<br>
-  对话探讨情感智能的研究起点、文学训练如何赋能人机交互直觉，以及如何用结构化评估驱动模型持续迭代。
+  讨论情感智能的研究起点、文学阅读对人机交互直觉的影响，以及如何用结构化评估推动模型迭代。
 * **Founder Park｜<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/qwen.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Qwen 3</span> 与垂域模型实践** <span class="media-link">\| 📄 [文章](https://mp.weixin.qq.com/s/pb8eoQhvAF9O5N3CSO7rIg)</span> <span class="media-link">\| 📄 [文章](https://news.sina.com.cn/sx/2025-04-30/detail-ineuxrwv4808216.shtml)</span>（转载）<br>
-  从语音转写中流失的情感副语言线索切入，剖析后训练中垂域能力与通用能力的平衡，以及推理成本、开源生态与产品闭环对技术路线的决定性影响。
+  从语音转写丢失的情感副语言线索谈起，分析后训练中垂域能力与通用能力的平衡，以及推理成本、开源生态和产品落地对技术选型的影响。
 * **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/sciencenet.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">科学网</span>与中国科学报｜人皆孤独？他们用通义千问开发了一款心理大模型** <span class="media-link">\| 📄 [文章](https://news.sciencenet.cn/htmlnews/2023/12/513458.shtm)</span><br>
-  记录 **MindChat** 从家人陪伴需求出发走向开源心理大模型的创业与研发历程，呈现早期对模型迭代、生态协同与真实场景适配的思考。
+  记录 MindChat 从家人陪伴需求发展为开源心理大模型的过程，包括早期在模型迭代、社区协作和场景适配上的思考。
 {: .media-list}
 
 <details class="archive-details" markdown="1">
@@ -344,7 +344,7 @@ redirect_from:
 
 ## <span class="section-emoji" aria-hidden="true">🌱</span> Community & Activities {#community--activities}
 
-长期深耕**开源社区共建、高校人才培养与产学研生态连接**：从创立高校 AI 科创社团、统筹华东七省 50+ 高校开发者网络，到受聘**北京大学本科实验班“信班”企业导师**，持续将一线算法与工程方法论转化为开源项目与体系化课程。
+我长期参与开源社区建设与高校 AI 教育，曾创立校级 AI 社团、负责华东七省 50+ 所高校的开发者网络，并受聘为北京大学本科实验班“信班”企业导师。
 
 <strong class="brand-heading"><span class="brand-mark"><img class="brand-logo" src="/images/logos/pku.png" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async"></span><span>北京大学信息科学技术学院 | 本科实验班“信班”企业导师</span></strong><br>
 *2025.02 - 2025.08*
@@ -354,14 +354,14 @@ redirect_from:
 *2021.09 - 2022.07*
 {: .role-heading}
 
-* 统筹飞桨领航团**华东七省**运营，负责高校拓展、团长选拔、活动策划与项目推进。任期内新增覆盖 **50+ 所高校**，包括浙江大学、东南大学、上海科技大学、南京航空航天大学、苏州大学、华东理工大学与合肥工业大学等。
+* 负责飞桨领航团在华东七省的运营，包括高校拓展、团长选拔、活动策划与项目推进。任期内新增覆盖 50+ 所高校，包括浙江大学、东南大学、上海科技大学、南京航空航天大学、苏州大学、华东理工大学与合肥工业大学。
 
 <strong class="brand-heading"><span class="brand-mark"><img class="brand-logo" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async"></span><span>[华东理工大学飞桨领航团](https://www.paddlepaddle.org.cn/ppdenavigategroup) | 团长</span></strong><br>
 *2021.04 - 2022.01*
 {: .role-heading}
 
-* 从零组建校级飞桨领航团，组织主题讲座、知识竞赛、实操挑战赛与项目体验，累计举办 **5+ 场活动**、覆盖 **100+ 人次**、孵化 **10+ 个项目**。
-* 推进“教育部产学合作协同育人项目（百度公司 & 华东理工大学）”课程建设，将社区实践整理为面向校内 AI 人才培养的课程资源。
+* 从零组建校级飞桨领航团，组织主题讲座、知识竞赛、实操挑战赛与项目体验，累计举办 5+ 场活动、覆盖 100+ 人次、孵化 10+ 个项目。
+* 推进“教育部产学合作协同育人项目（百度公司 & 华东理工大学）”的课程建设，将社区实践整理为校内 AI 课程资源。
 
 <details class="archive-details" markdown="1">
 <summary>更多社区与社会实践</summary>
@@ -385,7 +385,7 @@ redirect_from:
 
 ## <span class="section-emoji" aria-hidden="true">🏅</span> Awards & Honors {#awards--honors}
 
-获颁**心言集团 2024 年度唯一总裁特别奖**{: .key-accent}，累计斩获**国家级竞赛一等奖 2 项**{: .key-accent}、**中国国际大学生创新大赛（原“互联网+”）全国银奖 1 项与铜奖 2 项**，以及**百度飞桨开发者技术专家（PPDE）、开放原子开源基金会活力开源贡献者、Qwen Ambassador、百度 AIStudio 年度影响力人物 TOP10** 等开源生态核心荣誉。
+我曾获得**心言集团 2024 年度唯一总裁特别奖**{: .key-accent}、**2 项国家级竞赛一等奖**{: .key-accent}，以及中国国际大学生创新大赛（原“互联网+”）全国银奖 1 项与铜奖 2 项。我也入选了百度飞桨开发者技术专家（PPDE）、开放原子开源基金会活力开源贡献者、Qwen Ambassador 与百度 AIStudio 年度影响力人物 TOP10。
 
 ### Featured Awards
 
@@ -435,11 +435,11 @@ redirect_from:
 * 2021 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">飞桨</span>黑客马拉松**优秀开源项目奖** <span class="media-link">\| 🔏 [证明](/proof/%E9%A3%9E%E6%A1%A8%E9%BB%91%E5%AE%A2%E6%9D%BE.jpg)</span>
 * 2021 WAVE SUMMIT 2021+ **优秀开源项目** <span class="media-link">\| 🔏 [证明](/proof/WS%E4%BC%98%E7%A7%80%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE.jpg)</span>
 * 2022 国家级大学生创新创业项目**第一主持人**，**优秀结题** <span class="media-link">\| 🔏 [证明](https://cxcy.ecust.edu.cn/2023/1206/c14247a163409/page.htm)</span>
-* <span class="brand-token"><img class="brand-logo brand-logo--inline brand-logo--intel" src="/images/logos/intel.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">英特尔</span>创新大使。
-* 2022 <span class="brand-token"><img class="brand-logo brand-logo--inline brand-logo--jina" src="/images/logos/jina.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Jina</span> 社区活跃贡献者。
-* 2022 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenI 启智社区</span>积极贡献者。
-* 2022 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenI 启智社区</span>活跃开发者。
-* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">百度飞桨</span> WAVE SUMMIT 2021 与 2021+ 优秀开源开发者。
+* <span class="brand-token"><img class="brand-logo brand-logo--inline brand-logo--intel" src="/images/logos/intel.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">英特尔</span>创新大使
+* 2022 <span class="brand-token"><img class="brand-logo brand-logo--inline brand-logo--jina" src="/images/logos/jina.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Jina</span> 社区活跃贡献者
+* 2022 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenI 启智社区</span>积极贡献者
+* 2022 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenI 启智社区</span>活跃开发者
+* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">百度飞桨</span> WAVE SUMMIT 2021 与 2021+ 优秀开源开发者
 
 </details>
 

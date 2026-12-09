@@ -1,7 +1,7 @@
 ---
 permalink: /en/
 title: "Xin Yan · Creator · Builder · Researcher"
-excerpt: "Xin Yan is an entrepreneur, algorithm architect and researcher focused on embodied native multimodal foundation models, Agentic Omni-modal ContextOS, and end-to-end Product–Data–Model–Harness co-design. Senior Algorithm Engineer at XYRobot leading xyVL and SenseMem."
+excerpt: "Xin Yan is an entrepreneur, algorithm engineer, and researcher focused on long-term human-AI interaction, embodied multimodal models, and omni-modal memory systems. Senior Algorithm Engineer at XYRobot leading xyVL and SenseMem."
 lang: en
 author_profile: true
 ---
@@ -16,16 +16,16 @@ author_profile: true
 
 # <span class="section-emoji" aria-hidden="true">👋</span> About {#about}
 
-I am **Xin Yan (颜鑫)** — creator, builder, researcher, and an **entrepreneur at heart**{: .key-accent}. My work centers on **sustained human–AI and embodied interaction**, applying **end-to-end co-design**{: .key-accent} across **product definition, multimodal data & rubrics, foundation model post-training, agentic harnesses, and evaluation** to turn frontier research into deployable systems.
+I am **Xin Yan (颜鑫)**, a creator, builder, researcher, and **entrepreneur**{: .key-accent}. I work on long-term human-AI interaction and embodied AI. Through **end-to-end co-design**{: .key-accent}, I connect product definition, multimodal data and rubrics, model post-training, and evaluation to turn research into shippable systems.
 {: .intro-lead}
 
-As a **Senior Algorithm Engineer at XYRobot**, I lead **robotics algorithm architecture**, directing the **xyVL embodied native multimodal foundation models** alongside the **xyData** and **xyJudge** Rubrics System, and initiated **SenseMem**, an Agentic Omni-modal ContextOS achieving **SOTA**{: .key-accent} across MOSAIC and three other major memory benchmarks. Previously, I led a **5–20 person** team at **Cylingo Group** to ship the **Xinyuan** multimodal and domain model suite with **20,000+ downloads**, where **Xinyuan-VL-2B** ranked **#1 in the <4B category**{: .key-accent} on the OpenCompass & Hugging Face Open VLM Leaderboard. Earlier, I co-founded **X-D Lab**, open-sourcing **MindChat** and **Sunsimiao**. I hold a B.Eng. in Automation from **East China University of Science and Technology**.
+I am a Senior Algorithm Engineer at XYRobot, where I lead robotics algorithm architecture. I direct the xyVL embodied multimodal foundation models along with xyData and xyJudge. I also initiated SenseMem, an Agentic Omni-modal ContextOS that holds **SOTA**{: .key-accent} on MOSAIC and three other memory benchmarks. Previously, I led a team of 5 to 20 engineers at Cylingo Group to build the Xinyuan model suite. Those open-source models reached 20,000+ downloads, and Xinyuan-VL-2B ranked **#1 in the <4B category**{: .key-accent} on the OpenCompass and Hugging Face Open VLM Leaderboard. Earlier, I co-founded X-D Lab and open-sourced MindChat and Sunsimiao. I hold a B.Eng. in Automation from East China University of Science and Technology.
 
-My core research and engineering focus is **long-horizon human–AI symbiosis**: building embodied multimodal foundation models through **Data–Rubrics–Policy co-design**, advancing **Agentic Memory & Context Engineering** so agents continuously revise knowledge and compile task context across omni-modal streams, and grounding affective intelligence in full-duplex embodied interaction.
+My work focuses on three problems in long-term human-AI interaction. I co-design data, rubrics, and policies to train embodied multimodal models for physical environments. I build Agentic Memory and Context Engineering systems so agents revise knowledge and assemble task context across omni-modal streams. I also combine full-duplex audiovisual interaction with affective intelligence so systems read human intent more accurately.
 
-My MBTI type is **INTJ**. Literature sharpens how I read human nuance and grounds my instincts in affective intelligence and product taste.
+My MBTI type is INTJ. Reading literature sharpens how I notice human detail, and that sensibility shapes my judgment in affective intelligence and product design.
 
-As a **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Datawhale Member](https://mp.weixin.qq.com/s/_I-aNX1lAPV2_eYoS0w_Bg)</span>**, **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/qwen.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Qwen Ambassador</span>**, and **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/pku.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Industry Mentor for Peking University's Xin Class</span>**, I actively build open-source ecosystems and technical curricula. Open-source projects I have initiated or contributed to have earned **30,000+ GitHub Stars**{: .key-accent} in total, alongside a co-authored **Tsinghua University Press** book, publications in **IEEE TIFS and TCE**, and ongoing **[talks & media](#talks-media-en)**.
+I contribute to open-source communities and technical education as a <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Datawhale Member](https://mp.weixin.qq.com/s/_I-aNX1lAPV2_eYoS0w_Bg)</span>, a <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/qwen.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Qwen Ambassador</span>, and an <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/pku.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Industry Mentor for Peking University's Xin Class</span>. Open-source projects I initiated or contributed to have earned **30,000+ GitHub Stars**{: .key-accent}. I also co-authored a book with Tsinghua University Press, published papers in IEEE TIFS and TCE, and share my work through courses and [talks and media](#talks-media-en).
 
 </section>
 
@@ -35,13 +35,13 @@ As a **<span class="brand-token"><img class="brand-logo brand-logo--inline" src=
 
 ## <span class="section-emoji" aria-hidden="true">📰</span> News {#news}
 
-* *2026.11* <span class="news-emoji" aria-hidden="true">📺</span> Featured in an exclusive interview on **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/zhejiang-tv.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Zhejiang TV</span>**, sharing frontline work on embodied and affective AI <span class="media-link">\| 🎬 [Video](http://wap.cztv.com/tv/35/2991249.html)</span>.
-* *2026.08* <span class="news-emoji" aria-hidden="true">🔥</span> Profiled in **Huozhong Shuo (火种说)** by **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelbest.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelBest</span> & <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openbmb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenBMB</span>**, detailing the engineering behind **YRobot**{: .key-accent}, a full-duplex omni-modal desktop companion robot <span class="media-link">\| 📄 [Article](https://mp.weixin.qq.com/s/8pZUlvvhBve3G9CBNt_Q3Q)</span>.
+* *2026.11* <span class="news-emoji" aria-hidden="true">📺</span> Interviewed on <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/zhejiang-tv.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Zhejiang TV</span> about engineering embodied and affective AI systems <span class="media-link">\| 🎬 [Video](http://wap.cztv.com/tv/35/2991249.html)</span>.
+* *2026.08* <span class="news-emoji" aria-hidden="true">🔥</span> Profiled in Huozhong Shuo (火种说) by <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelbest.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelBest</span> and <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openbmb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenBMB</span> on building **YRobot**{: .key-accent}, a full-duplex omni-modal desktop companion robot <span class="media-link">\| 📄 [Article](https://mp.weixin.qq.com/s/8pZUlvvhBve3G9CBNt_Q3Q)</span>.
 * *2026.05* <span class="news-emoji" aria-hidden="true">📖</span> Co-authored *LangChain Large Model Application Development: From Beginner to Practice*, published by **Tsinghua University Press**{: .key-accent}.
-* *2026.01* <span class="news-emoji" aria-hidden="true">🏆</span> **First Prize**{: .key-accent} in the 2025 Synthetic Data Competition, Lingxi AI for Mental Health track, with the **MindChat** team <span class="media-link">\| 📄 [Article](https://www.shobserver.com/wx/detail.do?id=1047568)</span>.
-* *2025.09* <span class="news-emoji" aria-hidden="true">🎤</span> Invited Speaker at the 2025 <span class="brand-token"><img class="brand-logo brand-logo--wordmark" src="/images/logos/apsara-wordmark.png" alt="" aria-hidden="true" width="386" height="38" loading="lazy" decoding="async"><span class="visually-hidden">Apsara Conference</span></span> forum "Doing AI, the Gen-Z Way" <span class="media-link">\| 🎬 [Video](https://yunqi.aliyun.com/2025/session?agendaId=6012)</span>.
-* *2025.07* <span class="news-emoji" aria-hidden="true">🥉</span> **National Bronze Award** in the 2024 China International College Students' Innovation Competition.
-* *2025.07* <span class="news-emoji" aria-hidden="true">🎧</span> Joint in-depth interview with <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Tongyi Lab</span> × <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> on affective intelligence, eval-driven iteration, and literature's influence on AI product judgment <span class="media-link">\| 🎧 [Podcast](https://www.xiaoyuzhoufm.com/episode/6878c7f5a9dec92500c5c93e)</span>.
+* *2026.01* <span class="news-emoji" aria-hidden="true">🏆</span> Won **First Prize**{: .key-accent} in the 2025 Synthetic Data Competition, Lingxi AI for Mental Health track, with the MindChat team <span class="media-link">\| 📄 [Article](https://www.shobserver.com/wx/detail.do?id=1047568)</span>.
+* *2025.09* <span class="news-emoji" aria-hidden="true">🎤</span> Spoke at the 2025 <span class="brand-token"><img class="brand-logo brand-logo--wordmark" src="/images/logos/apsara-wordmark.png" alt="" aria-hidden="true" width="386" height="38" loading="lazy" decoding="async"><span class="visually-hidden">Apsara Conference</span></span> forum "Doing AI, the Gen-Z Way" <span class="media-link">\| 🎬 [Video](https://yunqi.aliyun.com/2025/session?agendaId=6012)</span>.
+* *2025.07* <span class="news-emoji" aria-hidden="true">🥉</span> Won a National Bronze Award in the 2024 China International College Students' Innovation Competition.
+* *2025.07* <span class="news-emoji" aria-hidden="true">🎧</span> Joined a joint interview with <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Tongyi Lab</span> × <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> on affective intelligence, eval-driven iteration, and how literature shapes product judgment <span class="media-link">\| 🎧 [Podcast](https://www.xiaoyuzhoufm.com/episode/6878c7f5a9dec92500c5c93e)</span>.
 {: .news-list role="list"}
 
 </section>
@@ -67,17 +67,17 @@ As a **<span class="brand-token"><img class="brand-logo brand-logo--inline" src=
 </figure>
 <div class="paper-box-text" markdown="1">
 
-I lead core robotics algorithm architecture at **XYRobot (心言机器人)**, driving a closed-loop **Data–Rubrics–Model co-design**{: .key-accent} system uniting **xyVL** (embodied native multimodal foundation models), **xyData** (automated multimodal data curation), and **xyJudge** (a unified embodied **Rubrics System**). Co-designed around environmental understanding, spatial reasoning, safety alignment, navigation, and planning, xyData shapes the training distribution, xyJudge encodes quality gates and task objectives into executable rubrics, and xyVL realizes physical-world capabilities through staged multimodal post-training.
+I lead core robotics algorithm architecture at XYRobot (心言机器人). My team built a **data, rubrics, and model co-design**{: .key-accent} loop across three components: xyVL (embodied multimodal foundation models), xyData (automated multimodal data curation), and xyJudge (a unified embodied rubrics system). They target environmental understanding, spatial reasoning, safety alignment, navigation, and planning. xyData shapes the training distribution, xyJudge turns quality checks and task goals into executable rubrics, and xyVL builds physical-world capabilities through staged post-training.
 
-**xyData — End-to-End Automated Multimodal Data Engine.** Integrates **50+ open-source datasets (~45M raw samples)** from <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span>, <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/github.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">GitHub</span>, and <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> spanning text, image, video, robotics, and autonomous driving. Through automated ingestion, schema unification, quality gating, and difficulty stratification, distills **18M high-signal samples**{: .key-accent} into stage-aware **data mixtures** tailored for SFT, distillation, and reinforcement learning.
+**xyData** is an automated multimodal data engine. It ingests 50+ open-source datasets (about 45M raw samples) from <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span>, <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/github.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">GitHub</span>, and <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> across text, images, video, robotics, and autonomous driving. Automated ingestion, schema unification, quality filtering, and difficulty stratification narrow that pool to **18M high-signal samples**{: .key-accent}. The engine then builds stage-specific data mixtures for SFT, distillation, and reinforcement learning.
 
 </div>
 </div>
 <div class="paper-box-text" markdown="1">
 
-**xyJudge — Unified Embodied Rubrics System.** Translates data quality standards and embodied task specifications into structured **rubrics**, combining deterministic heuristic checks (length, language, deduplication, schema integrity) with **model-as-a-judge** evaluation via **Qwen3.6-35B-A3B** across quality, difficulty, redundancy, complexity, and coherence. Async concurrency and checkpoint recovery scale automated evaluation and annotation to **tens of millions of samples**, establishing a consistent baseline for xyData curation and post-training mixtures.
+**xyJudge** is a unified rubrics system for embodied tasks. It pairs deterministic heuristics (length, language, deduplication, and schema checks) with model-as-a-judge scoring via Qwen3.6-35B-A3B across quality, difficulty, redundancy, complexity, and coherence. Async concurrency and checkpoint recovery scale annotation to tens of millions of samples. That output gives xyData filtering and post-training mixtures a reproducible baseline.
 
-**xyVL — Embodied Native Multimodal Foundation Models.** Built atop **Qwen3.5** via a three-stage multimodal **post-training** pipeline: **SFT → On-Policy Distillation (OPD) → GRPO**{: .key-accent}. SFT grounds instruction following and embodied task execution; OPD leverages **Qwen3.5-27B** as a teacher over student-generated on-policy rollouts to eliminate exposure bias; GRPO optimizes task rewards for reasoning, safety, navigation, and planning — tightly co-designed with xyData mixtures and xyJudge rubrics.
+**xyVL** is a family of embodied multimodal foundation models built on Qwen3.5. It uses a three-stage post-training pipeline: **SFT, On-Policy Distillation (OPD), and GRPO**{: .key-accent}. SFT teaches instruction following and core embodied tasks. OPD uses Qwen3.5-27B as a teacher on student-generated rollouts to remove exposure bias. GRPO optimizes task rewards for reasoning, safety, navigation, and planning. Every stage iterates alongside xyData mixtures and xyJudge rubrics.
 
 </div>
 </div>
@@ -86,7 +86,7 @@ I lead core robotics algorithm architecture at **XYRobot (心言机器人)**, dr
 <h4 class="project-title"><span class="brand-mark"><img class="brand-logo brand-logo--project brand-logo--sensemem" src="/images/logos/sensemem.png" alt="" aria-hidden="true" width="30" height="30" loading="lazy" decoding="async"></span> <a href="https://github.com/SenseMem/SenseMem">SenseMem: Agentic Omni-modal ContextOS</a></h4>
 <div class="paper-box-text" markdown="1">
 
-I initiated and architected **SenseMem**, an **Agentic Omni-modal ContextOS**{: .key-accent} serving as the persistent memory and **Context Engineering** substrate for **personal agents, agentic harnesses, and embodied interaction systems**. It transforms ongoing experiences across text, images, audio, and video into revisable, traceable memory under the **3S** architecture: **Smarter** (lifecycle memory formation, epistemic revision, and recall), **Swifter** (composable model backends and multi-protocol integration), and **Stronger** (cross-modal, cross-task generalization across edge-to-cloud deployments).
+I initiated and architected **SenseMem**, an **Agentic Omni-modal ContextOS**{: .key-accent} that provides persistent memory and Context Engineering for personal agents, agentic harnesses, and embodied systems. It turns ongoing text, image, audio, and video streams into revisable, traceable memory. The architecture follows the 3S design goals: Smarter (memory formation, revision, and recall), Swifter (composable model backends and multi-protocol access), and Stronger (cross-modal and cross-task generalization across edge and cloud deployments).
 
 </div>
 <div class="project-row">
@@ -96,7 +96,7 @@ I initiated and architected **SenseMem**, an **Agentic Omni-modal ContextOS**{: 
 </figure>
 <div class="paper-box-text" markdown="1">
 
-I lead the design and implementation of the **Memory Kernel**, defining a unified content contract over text, images, audio, video, and their ordered compositions with a **source-first** separation between immutable observations and derived knowledge. Grounded by identity, spatiotemporal, evidence, and version lineage, the kernel orchestrates models on demand for memory formation and evolves continuously through auditable, rollback-safe **consolidation, correction, reinforcement, and reversible forgetting**.
+I lead the design and implementation of the Memory Kernel. It defines a single content contract for text, images, audio, video, and ordered sequences of them. Its source-first layout separates immutable observations from derived knowledge. Every memory update tracks identity, time, place, evidence, and version lineage. The kernel calls models on demand to form memories and updates state through auditable, rollback-safe consolidation, correction, reinforcement, and reversible forgetting.
 
 </div>
 </div>
@@ -107,18 +107,18 @@ I lead the design and implementation of the **Memory Kernel**, defining a unifie
 </figure>
 <div class="paper-box-text" markdown="1">
 
-**Hybrid Retrieval** fuses dense retrieval, lexical search, spatiotemporal and entity constraints, and optional semantic reranking to recall task-relevant memories. The **Context Compiler** packs memories, raw media, and evidence closures within strict item, character, and media budgets — explicitly surfacing conflicts and knowledge gaps to support grounded reasoning.
+Hybrid Retrieval combines dense retrieval, lexical search, spatiotemporal and entity filters, and optional semantic reranking to recall relevant memories. The Context Compiler packs memories, raw media, and supporting evidence within strict item, character, and media budgets. It also flags conflicts and missing facts so the host agent can reason with explicit evidence.
 
 </div>
 </div>
 <div class="paper-box-text" markdown="1">
 
-**SQLite and native media** preserve authoritative state alongside a rebuildable **Zvec** index. Typed contracts decouple local and remote embedding, generation, speech, vision, and memory-processing models, while unified **SDK, REST, MCP, and CLI** interfaces share the kernel to connect memory and context operations with any host harness's goals, scheduling, and actions.
+SQLite and native media files store primary state alongside a rebuildable Zvec index. Typed contracts decouple local and remote models for embedding, generation, speech, vision, and memory processing. SDK, REST, MCP, and CLI interfaces share the same kernel and connect directly to a host harness's goals, scheduling, and actions.
 
 </div>
 <div class="paper-box-text" markdown="1">
 
-As of November 2026, SenseMem achieves **state-of-the-art (SOTA) performance**{: .key-accent} across four authoritative memory benchmarks: **MOSAIC** (omni-modal cross-session memory over text, images, audio, and video), **Mem-Gallery** (visual personal memory and image-grounded dialogue), **ATM-Bench** (retrieval and reasoning over heterogeneous personal archives including email, images, and video), and **LoCoMo-Refined** (multi-session long-term conversational memory).
+As of November 2026, SenseMem holds **state-of-the-art (SOTA) results**{: .key-accent} on four memory benchmarks: MOSAIC (omni-modal cross-session memory over text, images, audio, and video), Mem-Gallery (visual personal memory and image-grounded dialogue), ATM-Bench (retrieval and reasoning over personal email, image, and video archives), and LoCoMo-Refined (multi-session conversational memory).
 
 </div>
 </div>
@@ -132,15 +132,15 @@ As of November 2026, SenseMem achieves **state-of-the-art (SOTA) performance**{:
 <p class="experience-date">March 2024 - January 2026</p>
 </header>
 
-I led 0-to-1 R&D and delivery of the **Xinyuan** multimodal and domain foundation model suite, directing a **5–20 person** algorithm and engineering team across multi-source multimodal data curation, **continual pre-training, mid-training, SFT, and RLHF preference alignment**, multidimensional evaluation, and production deployment. Open-source releases in the series have accumulated **20,000+ downloads**{: .key-accent} across <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span> and <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span>, and I was awarded **Cylingo Group's Sole Annual President's Special Award**{: .key-accent} in late 2024.
+I led 0-to-1 R&D and delivery of the Xinyuan multimodal and domain model suite, directing a team of 5 to 20 engineers. Our scope covered multimodal data curation, continual pre-training, mid-training, SFT, RLHF preference alignment, evaluation, and production deployment. Open-source models in the series have reached **20,000+ downloads**{: .key-accent} on <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/huggingface.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Hugging Face</span> and <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span>. In late 2024, I received **Cylingo Group's Sole Annual President's Special Award**{: .key-accent}.
 
-For psychological support, education, and companionship, I instituted an **eval-driven iteration loop** — translating multi-turn continuity, affective nuance, knowledge grounding, and domain safety into measurable training and evaluation dimensions guided by failure-mode analysis and live user feedback. Base-model selection and sizing systematically balanced domain gains, general capabilities, inference latency, ecosystem tooling, and serving cost.
+For psychological support, education, and companionship, I built an eval-driven iteration loop. We turned multi-turn continuity, empathetic tone, factual grounding, and domain safety into measurable training and evaluation criteria, then improved the models using failure analysis and live user feedback. When selecting base models and parameter sizes, I weighed domain gains against general capability, latency, ecosystem tooling, and serving cost.
 
 Selected work:
 
-* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/xinyuan.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Xinyuan-VL-2B](https://huggingface.co/Cylingo/Xinyuan-VL-2B)</span>: Built on Qwen2-VL-2B-Instruct with **5M+ multimodal samples** for on-device visual understanding; ranked **#1 in the <4B parameter category**{: .key-accent} on the OpenCompass & Hugging Face Open VLM Leaderboard (September 2024). See the [ModelScope event report](https://developer.aliyun.com/article/1664742) for coverage.
-* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/xinyuan.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Xinyuan-LLM-14B-0428](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428)</span>: Built on Qwen3-14B-Base with **100K+ psychological dialogues and 1M+ medical corpora** for high-empathy mental health and educational support, open-sourcing weights and deployment recipes.
-* Delivered an invited talk, "Open Source Technology Driving Pan-Psychological Services and AI Inclusion," at the **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> Developer Co-Creation Event**, and joined a [<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Tongyi Lab</span> × ModelScope in-depth interview](https://mp.weixin.qq.com/s/a16sWs_QPtvoeY4J5eexTg) on base-model selection, eval loops, personalization, and edge deployment.
+* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/xinyuan.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Xinyuan-VL-2B](https://huggingface.co/Cylingo/Xinyuan-VL-2B)</span>: Fine-tuned from Qwen2-VL-2B-Instruct on 5M+ multimodal samples for on-device visual understanding. It ranked **#1 in the <4B parameter category**{: .key-accent} on the OpenCompass and Hugging Face Open VLM Leaderboard in September 2024. See the [ModelScope event report](https://developer.aliyun.com/article/1664742).
+* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/xinyuan.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Xinyuan-LLM-14B-0428](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428)</span>: Trained from Qwen3-14B-Base on 100K+ psychological dialogues and 1M+ medical texts for mental health and educational support, with open-source weights and private deployment guides.
+* Delivered an invited talk, "Open Source Technology Driving Pan-Psychological Services and AI Inclusion," at the <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span> Developer Co-Creation Event. I also joined a [<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Tongyi Lab</span> × ModelScope interview](https://mp.weixin.qq.com/s/a16sWs_QPtvoeY4J5eexTg) on base-model selection, eval loops, personalization, and edge deployment.
 
 </div>
 
@@ -155,11 +155,11 @@ Selected work:
 
 #### <span class="brand-mark"><span class="project-emoji" aria-hidden="true">🐳</span></span> [Health LLM Knowledge Platform: MindChat & Sunsimiao](https://github.com/X-D-Lab) {#health-llm-knowledge-platform-mindchat--sunsimiao}
 
-Born from a conversation with my mentor about family companionship, **MindChat** grew into an open-source suite of **psychological dialogue and medical knowledge models**. As **co-founder of X-D Lab**, I spearheaded **model post-training** and collaborated across million-scale domain data construction, evaluation design, and application integration.
+MindChat started from a conversation with my mentor about family companionship and grew into an open-source suite of psychological dialogue and medical knowledge models. As co-founder of X-D Lab, I led model post-training and collaborated on million-scale data curation, evaluation, and application integration.
 
-Focusing on **domain adaptation and instruction tuning**, I trained multi-turn empathetic response and Socratic questioning across million-scale corpora (spanning 0.5B–14B models plus an English psychological evaluator) while exploring multi-turn **retrieval, memory, and context management** grounded in conversational continuity, factual evidence, and domain fit.
+Using domain adaptation and instruction tuning on million-scale corpora, I trained models from 0.5B to 14B parameters, plus an English psychological evaluator, for multi-turn empathetic responses and Socratic questioning. I also explored multi-turn retrieval, memory, and context management guided by conversational continuity, factual evidence, and domain fit.
 
-The team open-sourced [MindChat](https://github.com/X-D-Lab/MindChat) and [Sunsimiao](https://github.com/X-D-Lab/Sunsimiao) with weights, inference examples, and private deployment guides — featured by ScienceNet, Synced, and Qwen, and later winning First Prize in the 2025 Synthetic Data Competition, Lingxi AI for Mental Health track. Lessons from this work directly shaped the architecture of **SenseMem**.
+We open-sourced [MindChat](https://github.com/X-D-Lab/MindChat) and [Sunsimiao](https://github.com/X-D-Lab/Sunsimiao) with model weights, inference examples, and private deployment guides. ScienceNet, Synced, and Qwen covered the release, and the MindChat team later won First Prize in the 2025 Synthetic Data Competition, Lingxi AI for Mental Health track. Lessons from this work directly shaped SenseMem.
 
 </div>
 
@@ -179,11 +179,11 @@ The team open-sourced [MindChat](https://github.com/X-D-Lab/MindChat) and [Sunsi
 
 ### <span class="brand-mark"><img class="brand-logo brand-logo--project" src="/images/logos/fatebridge.png" alt="" aria-hidden="true" width="24" height="24" loading="lazy" decoding="async"></span> [FateBridge: A Deterministic Domain Computation Engine for Agentic Harnesses](https://github.com/thomas-yanxin/FateBridge) {#fatebridge-a-traditional-metaphysics-and-astrology-engine-for-agentic-harnesses}
 
-I initiated and built **FateBridge**, a deterministic **local domain computation engine** for **agentic harnesses**. Solving LLM hallucination in complex calendrical and symbolic systems, it encodes traditional metaphysics and astrology into verifiable tools with strict input and output contracts so agents reason over exact, traceable computations.
+I initiated and built FateBridge, a deterministic local domain computation engine for agentic harnesses. LLMs often hallucinate on complex calendrical and symbolic rules. FateBridge encodes traditional metaphysics and astrology into verifiable tools with strict input and output contracts, so agents reason from exact results.
 
-The engine exposes **92 MCP tools**{: .key-accent} (spanning BaZi, Zi Wei Dou Shu, and Western astrology) alongside **CLI and REST API** interfaces. A unified **Tool Catalog**, strict schema validation, and a shared execution layer reuse domain services and calculation kernels, delivering structured outputs within response budgets.
+The engine exposes **92 MCP tools**{: .key-accent} covering BaZi, Zi Wei Dou Shu, and Western astrology, alongside CLI and REST API interfaces. A unified Tool Catalog, strict schema validation, and a shared execution layer reuse domain services and calculation kernels, returning structured output within response budgets.
 
-The calculation kernels tackle **calendar and solar-term boundaries, time zones, true solar time, and multi-school rule traditions**, verified through algorithmic regression suites, independent reference checks, and cross-interface parity tests so agents anchor every explanation in explicit inputs and rule provenance.
+The calculation kernels handle calendar and solar-term boundaries, time zones, true solar time, and multi-school rule traditions. Algorithmic regression suites, independent reference checks, and cross-interface parity tests verify every calculation so agents can trace each answer to explicit inputs and rule sources.
 
 </div>
 
@@ -191,11 +191,11 @@ The calculation kernels tackle **calendar and solar-term boundaries, time zones,
 
 ### <span class="brand-mark"><span class="project-emoji" aria-hidden="true">📖</span></span> <span class="project-label">QianYe (亲百问): Human-Centered AI for Family Memory & Shared Storytelling</span> {#qianye--family-memory-and-shared-storytelling}
 
-I led **product definition and full-stack WeChat Mini Program development** for **QianYe**, a public-interest product for **AI-assisted family memory and collaborative storytelling**. Photographs, keepsakes, and voices act as narrative triggers, turning asynchronous family stories into shared, cross-generational memory journals.
+I led product definition and full-stack WeChat Mini Program development for QianYe, a public-interest product for family memory and shared storytelling. Photographs, keepsakes, and voices prompt family members to record asynchronous stories, which the app organizes into shared memory journals across generations.
 
-Built on a native WeChat Mini Program, CloudBase serverless functions, and shared domain modules, it connects audio recording, async ASR transcription, and optional LLM polishing in a **"Narrate → Verify → Archive"** human-in-the-loop workflow. Segmented autosave, draft recovery, large typography, and clear state feedback ensure an effortless experience for older adults.
+Built with a native WeChat Mini Program, CloudBase serverless functions, and shared domain modules, it links audio recording, async ASR transcription, and optional LLM polishing in a "narrate, verify, and archive" workflow. Segmented autosave, draft recovery, large typography, and clear status cues let older adults pause and resume at any time without losing progress.
 
-The design centers on **storyteller agency and family privacy**: original audio, photos, and transcripts are always preserved, letting narrators publish verbatim or review AI-assisted edits word by word, while family spaces and invitation permissions keep expression and sharing firmly under family control.
+The design protects storyteller agency and family privacy. Original audio, photos, and transcripts stay intact so narrators can publish verbatim or review AI edits word by word. Family spaces and invitation permissions keep expression and sharing under family control.
 
 </div>
 
@@ -203,11 +203,11 @@ The design centers on **storyteller agency and family privacy**: original audio,
 
 ### <span class="brand-mark"><img class="brand-logo brand-logo--project" src="/images/logos/colugomum.png" alt="" aria-hidden="true" width="24" height="24" loading="lazy" decoding="async"></span> [ColugoMum: Cloud–Edge–Device Visual Retrieval Retail Checkout Platform](https://github.com/thomas-yanxin/ColugoMum) {#colugomum-smart-retail-settlement-platform}
 
-I founded and launched **ColugoMum**, leading **project management, visual algorithm adaptation, and on-device frontend engineering** for an **image-retrieval-based** smart retail checkout system. Replacing closed-set classification with a dynamically updated feature gallery, it handles fine-grained packaging similarity and rapid SKU turnover.
+I founded and launched ColugoMum, leading project management, visual algorithm adaptation, and on-device frontend engineering. This smart retail checkout system uses image retrieval with a dynamically updated feature gallery instead of closed-set classification, handling similar packaging and frequent SKU changes.
 
-Built on **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">PP-ShiTu</span>**, I curated datasets, tuned lightweight retrieval models, and integrated cloud, edge, and device layers. Incremental gallery updates onboard new SKUs **without retraining**, co-optimizing retrieval accuracy, few-shot performance, and on-device latency.
+Built on <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">PP-ShiTu</span>, I curated datasets, tuned lightweight retrieval models, and integrated cloud, edge, and device layers. Incremental gallery updates add new SKUs without retraining while balancing retrieval accuracy, few-shot performance, and on-device latency.
 
-The system won **National First Prize at the 2022 China Robot and Artificial Intelligence Competition**{: .key-accent}, was showcased at **Baidu Wave Summit 2021+**, and produced an **IEEE CISCE [paper](https://ieeexplore.ieee.org/document/9851085)**, a granted utility model patent, a software copyright, open-source code, and official PaddlePaddle industry teaching materials. See the [technical article](https://developer.cloud.tencent.com/article/2146677) for experimental details.
+ColugoMum won **National First Prize at the 2022 China Robot and Artificial Intelligence Competition**{: .key-accent} and was presented at Baidu Wave Summit 2021+. The work resulted in an IEEE CISCE [paper](https://ieeexplore.ieee.org/document/9851085), a granted utility model patent, a software copyright, open-source code, and official PaddlePaddle teaching materials. See the [technical article](https://developer.cloud.tencent.com/article/2146677) for experimental details.
 
 </div>
 
@@ -215,11 +215,11 @@ The system won **National First Prize at the 2022 China Robot and Artificial Int
 
 ### <span class="brand-mark"><span class="project-emoji" aria-hidden="true">💬</span></span> [OXiaoPeng: Multi-Model Conversational & Generative AI Community Agent](https://github.com/thomas-yanxin/OXiaoPeng) {#oxiaopeng-a-model-application-built-from-community-needs}
 
-I founded and launched **OXiaoPeng**, an early **multi-model conversational and generative AI agent** for WeChat communities. Starting from spam moderation, onboarding, and FAQ support, it orchestrated ERNIE, PanGu, Yuan, ChatYuan, ChatGPT, and text-to-image pipelines inside live community workflows — with both requirements and naming co-created by the community.
+I founded and launched OXiaoPeng, an early multi-model conversational and generative AI agent for WeChat communities. It started with spam moderation, onboarding, and FAQ replies, then integrated ERNIE, PanGu, Yuan, ChatYuan, ChatGPT, and text-to-image pipelines into daily group chats. Community members co-created both its features and its name.
 
-I owned **multi-model API orchestration, feature iteration, and production reliability**, navigating rapid upstream API churn, dependency updates, and service recovery to sustain live generative AI operations in high-activity communities.
+I handled multi-model API orchestration, feature iteration, and production reliability. Managing frequent upstream API changes, dependency updates, and service failures kept the agent running in active groups.
 
-Early deployments served **2,000+ direct users** with an **indirect reach of 20,000+**{: .key-accent} across AI open-source communities, winning the **2022 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenI</span> Outstanding Project Incubation Award** and earning a **MiraclePlus (奇绩创坛) S23 interview shortlist**{: .key-accent}. Read ["2022, My Year with OpenI"](https://www.cnblogs.com/thomas-yanxin/p/17067454.html) for the full story.
+Early deployments served 2,000+ direct users with an **indirect reach of 20,000+**{: .key-accent} across AI open-source communities. The project won the 2022 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenI</span> Outstanding Project Incubation Award and earned a **MiraclePlus (奇绩创坛) S23 interview shortlist**{: .key-accent}. Read ["2022, My Year with OpenI"](https://www.cnblogs.com/thomas-yanxin/p/17067454.html) for the full story.
 
 </div>
 
@@ -231,7 +231,7 @@ Early deployments served **2,000+ direct users** with an **indirect reach of 20,
 
 ## <span class="section-emoji" aria-hidden="true">📚</span> Publications & IP {#publications--ip}
 
-Co-authored **1 technical book** (Tsinghua University Press), published papers across **IEEE TIFS, IEEE TCE, and CISCE**{: .key-accent}, and hold **1 granted utility model patent** and **3 software copyrights**. See [Google Scholar](https://scholar.google.com/citations?user=WYuXNL0AAAAJ&hl=en) for the complete publication record.
+I co-authored 1 technical book with Tsinghua University Press, published papers in **IEEE TIFS, IEEE TCE, and CISCE**{: .key-accent}, and hold 1 granted utility model patent and 3 software copyrights. See [Google Scholar](https://scholar.google.com/citations?user=WYuXNL0AAAAJ&hl=en) for the full publication list.
 
 ### Book
 
@@ -262,7 +262,7 @@ Co-authored **1 technical book** (Tsinghua University Press), published papers a
 
 ## <span class="section-emoji" aria-hidden="true">🎙️</span> Talks & Media {#talks--media}
 
-Invited to speak at **Apsara Conference, ModelScope, Baidu PaddlePaddle, and Datawhale** on **multimodal model selection, eval-driven iteration, and agent architecture**, and profiled by **Zhejiang TV, Tongyi Lab × ModelScope, ModelBest & OpenBMB, Founder Park, and ScienceNet** on full-duplex embodied interaction, affective intelligence, and humanistic product design.
+I have spoken at Apsara Conference, ModelScope, Baidu PaddlePaddle, and Datawhale on multimodal model selection, eval-driven iteration, and agent architecture. Zhejiang TV, Tongyi Lab × ModelScope, ModelBest and OpenBMB, Founder Park, and ScienceNet have also profiled my work on full-duplex embodied interaction, affective intelligence, and product design.
 
 ### Invited Talks
 
@@ -275,13 +275,13 @@ Invited to speak at **Apsara Conference, ModelScope, Baidu PaddlePaddle, and Dat
 ### Media Coverage
 
 * **Huozhong Shuo (火种说): From Seeing and Hearing to Empathetic Responses** <span class="media-link">\| 📄 [Article](https://mp.weixin.qq.com/s/8pZUlvvhBve3G9CBNt_Q3Q)</span>.<br>
-  A deep dive into **YRobot**, a full-duplex desktop companion robot running **MiniCPM-o 4.5** locally — detailing synchronized audiovisual streaming, real-time barge-in interruption, echo cancellation, and coordinated physical motion.
+  This profile covers YRobot, a full-duplex desktop companion robot running MiniCPM-o 4.5 locally. It breaks down synchronized audiovisual streaming, real-time barge-in interruption, echo cancellation, and coordinated physical motion.
 * **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/tongyi.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Tongyi Lab</span> × <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelscope.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ModelScope</span>: "Writing Code, Writing Emotions"** (2025) <span class="media-link">\| 📄 [Article](https://mp.weixin.qq.com/s/a16sWs_QPtvoeY4J5eexTg)</span> <span class="media-link">\| 🎬 [Video](https://www.bilibili.com/video/BV1GVgNzLEHs/)</span> <span class="media-link">\| 🎧 [Podcast](https://www.xiaoyuzhoufm.com/episode/6878c7f5a9dec92500c5c93e)</span> (47:52).<br>
-  An in-depth conversation on affective intelligence, how literary sensibility sharpens human–AI interaction intuition, and using structured evaluation to drive model iteration. Listening guide: **20:21** literature-related exploration, **29:28** affective intelligence and evaluation, **36:26** base-model selection.
+  This conversation covers affective intelligence, how literature shapes human-AI interaction judgment, and how structured evaluation drives model iteration. Listening guide: 20:21 literature-related exploration, 29:28 affective intelligence and evaluation, 36:26 base-model selection.
 * **Founder Park: Model Selection and Product Development** (2025) <span class="media-link">\| 📄 [Article](https://mp.weixin.qq.com/s/pb8eoQhvAF9O5N3CSO7rIg)</span> <span class="media-link">\| 📄 [Article](https://news.sina.com.cn/sx/2025-04-30/detail-ineuxrwv4808216.shtml)</span> (reprint).<br>
-  Examining paralinguistic emotional cues lost in speech transcription, balancing domain specialization with general capability during post-training, and how serving cost, ecosystems, and product loops govern architectural choices.
+  This article examines emotional cues lost during speech transcription, balancing domain specialization with general capability in post-training, and how serving cost, ecosystems, and product needs shape architecture.
 * **<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/sciencenet.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ScienceNet</span> and China Science Daily: The Origins of MindChat** (2023) <span class="media-link">\| 📄 [Article](https://news.sciencenet.cn/htmlnews/2023/12/513458.shtm)</span>.<br>
-  Tracing how a family-companionship question evolved into the open-source **MindChat** psychological LLM, alongside early reflections on model iteration, ecosystem alignment, and real-world fit.
+  This feature traces how a question about family companionship grew into the open-source MindChat psychological LLM, along with early notes on model iteration, ecosystem collaboration, and real-world fit.
 {: .media-list}
 
 <details class="archive-details" markdown="1">
@@ -318,7 +318,7 @@ Invited to speak at **Apsara Conference, ModelScope, Baidu PaddlePaddle, and Dat
 
 ## <span class="section-emoji" aria-hidden="true">🌱</span> Community & Activities {#community--activities}
 
-Dedicated to **open-source community building, university AI education, and industry–academia collaboration** — from founding campus AI societies and scaling an East China developer network across 7 provinces and 50+ universities to mentoring undergraduates in **Peking University's Xin Class**.
+I work on open-source community building and university AI education. I founded a campus AI group, coordinated a developer network across 7 provinces and 50+ universities in East China, and mentored undergraduates in Peking University's Xin Class.
 
 <strong class="brand-heading"><span class="brand-mark"><img class="brand-logo" src="/images/logos/pku.png" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async"></span><span>School of Electronics Engineering and Computer Science, Peking University | Industry Mentor, Xin Class (信班) Undergraduate Experimental Program</span></strong><br>
 *February 2025 - August 2025*
@@ -328,14 +328,14 @@ Dedicated to **open-source community building, university AI education, and indu
 *September 2021 - July 2022*
 {: .role-heading}
 
-* Coordinated operations across **seven provinces** in East China, including university outreach, local lead recruitment, events and project activities. Expanded coverage to **50+ universities**, including Zhejiang University, Southeast University, ShanghaiTech and ECUST.
+* Coordinated operations across seven provinces in East China, covering university outreach, local lead recruitment, events, and projects. Expanded coverage to 50+ universities, including Zhejiang University, Southeast University, ShanghaiTech, and ECUST.
 
 <strong class="brand-heading"><span class="brand-mark"><img class="brand-logo" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async"></span><span>[ECUST PaddlePaddle Navigator Group](https://www.paddlepaddle.org.cn/ppdenavigategroup) | Lead</span></strong><br>
 *April 2021 - January 2022*
 {: .role-heading}
 
-* Built the university group from scratch, organizing **5+ activities** with **100+ total attendances** and supporting **10+ projects** through lectures, competitions and practical sessions.
-* Turned community practice into course resources through the Baidu–ECUST industry-education collaboration project.
+* Built the university group from scratch, running 5+ events with 100+ total attendances and supporting 10+ projects through lectures, competitions, and workshops.
+* Turned community practice into course materials through the Baidu-ECUST industry-education collaboration project.
 
 <details class="archive-details" markdown="1">
 <summary>More community and education activities</summary>
@@ -359,7 +359,7 @@ Dedicated to **open-source community building, university AI education, and indu
 
 ## <span class="section-emoji" aria-hidden="true">🏅</span> Awards & Honors {#awards--honors}
 
-Recipient of **Cylingo Group's 2024 Sole Annual President's Special Award**{: .key-accent}, **2 National First Prizes**{: .key-accent}, **1 National Silver and 2 National Bronze Awards** in the China International College Students' Innovation ("Internet+") Competition, and flagship ecosystem recognitions including **Baidu PaddlePaddle Developer Expert (PPDE)**, **OpenAtom Active Open Source Contributor**, **Qwen Ambassador**, and **Baidu AIStudio Top 10 Influential Figures**.
+I received **Cylingo Group's 2024 Sole Annual President's Special Award**{: .key-accent}, **2 National First Prizes**{: .key-accent}, and 1 National Silver and 2 National Bronze Awards in the China International College Students' Innovation ("Internet+") Competition. Developer community honors include Baidu PaddlePaddle Developer Expert (PPDE), OpenAtom Active Open Source Contributor, Qwen Ambassador, and Baidu AIStudio Top 10 Influential Figures.
 
 ### Featured Awards
 

@@ -20,17 +20,19 @@
 }
 :root {
   color-scheme: light;
-  --ink: #20242a;
-  --secondary: #343a42;
-  --muted: #555b63;
-  --accent: #24496b;
+  --heading: #171717;
+  --ink: #262626;
+  --secondary: #737373;
+  --accent: #1D4ED8;
+  --rule: #EAEAEA;
   --paper: #fff;
-  --body-size: 9.2pt;
-  --meta-size: 8.3pt;
-  --leading: 1.44;
-  --section-gap: 5.5mm;
-  --role-gap: 4.5mm;
-  --item-gap: 1.5mm;
+  --body-size: 8.9pt;
+  --meta-size: 8.1pt;
+  --leading: 1.7;
+  --heading-leading: 1.2;
+  --section-gap: 3.7mm;
+  --role-gap: 2.7mm;
+  --item-gap: 0.9mm;
   --content-indent: 2.2mm;
 }
 * { box-sizing: border-box; }
@@ -42,6 +44,7 @@ body {
   font-size: var(--body-size);
   font-weight: 400;
   line-height: var(--leading);
+  letter-spacing: normal;
   -webkit-font-smoothing: antialiased;
 }
 ::selection { background: var(--accent); color: var(--paper); }
@@ -49,24 +52,27 @@ a { color: inherit; text-decoration: none; text-underline-offset: 0.2em; }
 a:hover { color: var(--accent); text-decoration: underline; }
 a:focus-visible { outline: 1.5px solid var(--accent); outline-offset: 3px; }
 h1, h2, h3, h4, strong { font-weight: 700; }
+h1, h2, h3, strong { color: var(--heading); }
 h1, h2, h3, h4, p, ul, dl, dd { margin: 0; }
-strong { color: var(--ink); }
-strong.achievement { white-space: nowrap; }
+strong.achievement {
+  color: var(--accent);
+  white-space: nowrap;
+}
 .sheet {
   width: 210mm;
   min-height: 297mm;
   margin: 8mm auto;
-  padding: 9mm 10mm 8mm;
+  padding: 8mm 9.5mm 8mm;
   background: var(--paper);
 }
 .identity {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 16mm;
   column-gap: 5mm;
-  row-gap: 1.4mm;
+  row-gap: 1.2mm;
   align-items: start;
-  padding-bottom: 2mm;
-  border-bottom: 0.8pt solid var(--accent);
+  padding-bottom: 1.8mm;
+  border-bottom: 1.4pt solid var(--accent);
 }
 .identity-copy { min-width: 0; align-self: center; }
 h1 {
@@ -74,31 +80,49 @@ h1 {
   align-items: baseline;
   gap: 3mm;
   font-size: 24pt;
-  line-height: 1.2;
-  letter-spacing: 0.035em;
+  line-height: var(--heading-leading);
+  letter-spacing: -0.045em;
 }
-.name-en { font-size: 15pt; font-weight: 500; letter-spacing: normal; }
+.name-en { font-size: 15pt; font-weight: 500; }
 .contact {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5mm 3.3mm;
-  margin-top: 1.7mm;
-  color: var(--muted);
-  font-size: 8.3pt;
+  margin-top: 1.4mm;
+  color: var(--secondary);
+  font-size: var(--meta-size);
   font-style: normal;
 }
-.summary { grid-column: 1 / -1; color: var(--secondary); font-size: 9.1pt; line-height: 1.5; }
-.summary p + p { margin-top: 0.55mm; }
+.summary { grid-column: 1 / -1; color: var(--ink); font-size: 8.9pt; line-height: var(--leading); }
+.summary p + p { margin-top: 0.45mm; }
 .summary strong { white-space: nowrap; }
 .portrait { grid-column: 2; grid-row: 1; width: 16mm; height: 20.7mm; object-fit: cover; }
 section { margin-top: var(--section-gap); }
+section + section,
+.credentials > section:first-child {
+  margin-top: 2.5mm;
+  padding-top: 2.5mm;
+  border-top: 0.5px solid var(--rule);
+}
 h2 {
-  margin-bottom: 1.35mm;
-  color: var(--accent);
-  font-size: 11.6pt;
-  line-height: 1.25;
-  letter-spacing: 0.04em;
+  position: relative;
+  margin-bottom: 1.2mm;
+  padding: 0 0 0 2.6mm;
+  color: var(--heading);
+  font-size: 10.6pt;
+  line-height: var(--heading-leading);
+  letter-spacing: normal;
   break-after: avoid;
+}
+h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.1em;
+  width: 2.4pt;
+  height: 0.92em;
+  border-radius: 1pt;
+  background: var(--accent);
 }
 section > .bullet-list { margin-inline-start: var(--content-indent); }
 .entry {
@@ -112,30 +136,30 @@ section > .bullet-list { margin-inline-start: var(--content-indent); }
   align-items: baseline;
   justify-content: space-between;
   gap: 0.4mm 3mm;
-  margin-bottom: 1mm;
+  margin-bottom: 0.65mm;
   break-after: avoid;
 }
-h3 { font-size: 10.7pt; line-height: 1.35; }
-.role { display: inline-block; margin-inline-start: 3mm; font-size: 10.2pt; white-space: nowrap; }
-.meta { display: inline-flex; gap: 2mm; color: var(--muted); font-size: var(--meta-size); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.entry-intro { margin: 0 0 0.9mm var(--project-indent); color: var(--secondary); }
+h3 { font-size: 10.2pt; line-height: var(--heading-leading); }
+.role { display: inline-block; margin-inline-start: 3mm; font-size: 9.8pt; white-space: nowrap; }
+.meta { display: inline-flex; gap: 2mm; color: var(--secondary); font-size: var(--meta-size); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.entry-intro { margin: 0 0 0.6mm var(--project-indent); color: var(--ink); }
 .bullet-list { padding-inline-start: calc(var(--content-indent) - 0.3mm); list-style: disc; }
 .entry > .bullet-list { padding-inline-start: calc(var(--project-indent) - 0.3mm); }
 .bullet-list > li { padding-inline-start: 0.3mm; break-inside: avoid; }
-.bullet-list > li::marker { color: var(--muted); font-size: calc(var(--body-size) * 0.65); }
+.bullet-list > li::marker { color: var(--accent); font-size: calc(var(--body-size) * 0.65); }
 .bullet-list > li + li { margin-top: var(--item-gap); }
-.project-title { display: inline; font-size: inherit; line-height: inherit; }
-.project-detail { margin-top: 0.55mm; color: var(--secondary); }
-.result-line { color: var(--ink); }
-.credentials { --item-gap: 0.75mm; font-size: 8.8pt; }
-.credentials .bullet-list { color: var(--secondary); }
+.project-title { display: inline; color: var(--heading); font-size: inherit; line-height: inherit; }
+.project-detail { margin-top: 0.35mm; color: var(--ink); }
+.result-line { color: var(--heading); }
+.credentials { --item-gap: 0.4mm; font-size: 8.6pt; }
+.credentials .bullet-list { color: var(--ink); }
 :is(#skills-heading, #honors-heading) + .bullet-list > li > strong:first-child {
   margin-inline-end: 0.4em;
 }
 .bullet-list .education-heading { margin-bottom: 0; }
-.education-heading h3 { color: var(--ink); font-size: 10.2pt; }
-.degree { margin-left: 2mm; color: var(--secondary); font-size: 9pt; font-weight: 400; white-space: nowrap; }
-.mentor-term { color: var(--muted); font-size: var(--meta-size); font-weight: 400; font-variant-numeric: tabular-nums; }
+.education-heading h3 { color: var(--heading); font-size: 9.8pt; }
+.degree { margin-left: 2mm; color: var(--secondary); font-size: 8.6pt; font-weight: 400; white-space: nowrap; }
+.mentor-term { color: var(--secondary); font-size: var(--meta-size); font-weight: 400; font-variant-numeric: tabular-nums; }
 .term { white-space: nowrap; }
 .cv-logo {
   display: inline-block;
@@ -150,20 +174,20 @@ h3 { font-size: 10.7pt; line-height: 1.35; }
 @media print {
   body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .sheet { margin: 0; }
-  .entry > .bullet-list { letter-spacing: -0.008em; }
-  #skills-heading + .bullet-list { letter-spacing: -0.006em; }
 }
 @media screen and (max-width: 820px) {
   .sheet { width: 100%; min-height: 0; margin: 0; padding: 5.5vw; }
 }
 @media screen and (max-width: 520px) {
-  :root { --body-size: 11pt; --meta-size: 9.4pt; --leading: 1.55; --section-gap: 7mm; --role-gap: 5.5mm; --item-gap: 3mm; --content-indent: 3.4mm; }
+  :root { --body-size: 11pt; --meta-size: 9.4pt; --leading: 1.7; --section-gap: 7mm; --role-gap: 5.5mm; --item-gap: 3mm; --content-indent: 3.4mm; }
   h1 { font-size: 27pt; gap: 2.5mm; }
   .name-en { font-size: 16pt; }
   .identity { grid-template-columns: minmax(0, 1fr) 15mm; column-gap: 3mm; row-gap: 3mm; }
   .portrait { width: 15mm; height: 20mm; }
   .contact { font-size: 9.4pt; column-gap: 2.5mm; overflow-wrap: anywhere; }
-  .summary { font-size: 11pt; line-height: 1.6; }
+  .summary { font-size: 11pt; line-height: var(--leading); }
+  section + section,
+  .credentials > section:first-child { margin-top: 4mm; padding-top: 4mm; }
   h2 { font-size: 12pt; margin-bottom: 2.5mm; }
   .entry-heading { flex-direction: column; align-items: flex-start; gap: 0.7mm; margin-bottom: 1.2mm; }
   h3, .education-heading h3 { font-size: 12pt; }
@@ -176,7 +200,7 @@ h3 { font-size: 10.7pt; line-height: 1.35; }
 <header class="identity"><div class="identity-copy"><h1><span class="name-cn">颜鑫</span> <span class="name-en" lang="en">Xin Yan</span></h1><address class="contact"><span><a href="mailto:yx20001210@gmail.com">yx20001210@gmail.com</a></span><span>北京</span><span><a href="https://thomas-yanxin.github.io">个人主页</a></span><span><a href="https://github.com/thomas-yanxin">GitHub</a></span></address></div><img class="portrait" src="../images/zhengjianzhao.JPEG" width="170" height="220" alt="颜鑫的证件照">
 <div class="summary">
 <p>从 0 到 1 定义并实现 AI 产品。围绕用户任务协同设计交互、模型训练、<span class="term" lang="en">Agentic Harness</span> 与评测，用评测结果和用户反馈迭代方案。</p>
-<p>曾带领 <strong>10 人算法与工程团队</strong>交付多个多模态大模型并推动开源。发起和参与的开源项目累计获 <strong>30,000+ GitHub Stars</strong>。</p>
+<p>曾带领 <strong>10 人算法与工程团队</strong>交付多个多模态大模型并推动开源。发起和参与的开源项目累计获 <strong class="achievement">30,000+ GitHub Stars</strong>。</p>
 </div>
 </header>
 <section aria-labelledby="experience-heading">
@@ -210,7 +234,7 @@ h3 { font-size: 10.7pt; line-height: 1.35; }
 <div class="entry-heading"><h3><a href="https://github.com/X-D-Lab">X-D Lab</a><img class="cv-logo cv-logo--heading cv-logo--xd-lab" src="../images/logos/xd-lab-symbol.png" width="25" height="25" alt="" aria-hidden="true"><span class="role">联合创始人</span></h3><span class="meta"><span>2023.06 - 2024.03</span><span>上海</span></span></div>
 <ul class="bullet-list" role="list">
 <li>
-<div class="project-lead"><h4 class="project-title"><a href="https://github.com/X-D-Lab/MindChat">MindChat</a>：</h4> 联合发起并负责心理对话模型 Post-Training，以百万级多轮语料训练共情回应与苏格拉底式问询，协同数据、评测与应用集成。开源可私有部署的 MindChat-LLM 系列与英文评测模型 MindChat-Evaluator，获 700+ GitHub Stars。</div>
+<div class="project-lead"><h4 class="project-title"><a href="https://github.com/X-D-Lab/MindChat">MindChat</a>：</h4> 联合发起并负责心理对话模型 Post-Training，以百万级多轮语料训练共情回应与苏格拉底式问询，协同数据、评测与应用集成。开源可私有部署的 MindChat-LLM 系列与英文评测模型 MindChat-Evaluator，获 <strong class="achievement">700+ GitHub Stars</strong>。</div>
 </li>
 <li>
 <div class="project-lead"><h4 class="project-title"><a href="https://github.com/X-D-Lab/Sunsimiao">Sunsimiao</a>：</h4> 构建百万级医学指令集，以 <span class="term">LoRA、QLoRA</span> 微调，以医学问答与考试评估模型，开源模型与部署材料。</div>
@@ -250,7 +274,7 @@ h3 { font-size: 10.7pt; line-height: 1.35; }
 <h2 id="honors-heading">荣誉与社区</h2>
 <ul class="bullet-list" role="list">
 <li><strong>企业导师</strong> 北京大学信息科学技术学院<img class="cv-logo" src="../images/logos/pku.png" width="13" height="13" alt="" aria-hidden="true"> 本科实验班“信班”<span class="term mentor-term">（2025 年 2 月至 8 月）</span></li>
-<li><strong>主要奖项</strong> MindChat 团队获 2025 合成数据大赛灵溪 AI for Mental Health 主题赛<strong>一等奖</strong>；2024 中国国际大学生创新大赛铜奖；2023“互联网+”全国铜奖、省级金奖；2022“互联网+”全国银奖、第 24 届中国机器人及人工智能大赛全国一等奖</li>
+<li><strong>主要奖项</strong> MindChat 团队获 2025 合成数据大赛灵溪 AI for Mental Health 主题赛<strong class="achievement">一等奖</strong>；2024 中国国际大学生创新大赛铜奖；2023“互联网+”全国铜奖、省级金奖；2022“互联网+”全国银奖、第 24 届中国机器人及人工智能大赛全国一等奖</li>
 <li><strong>社区经历</strong> Datawhale 成员、Qwen Ambassador、百度飞桨开发者技术专家；<span class="term">2021 至 2022 年</span>任飞桨领航团华东地区负责人，覆盖 7 省 50+ 高校；华东理工大学飞桨团队创始负责人</li>
 </ul>
 </section>
