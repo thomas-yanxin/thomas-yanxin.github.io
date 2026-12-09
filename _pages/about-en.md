@@ -181,7 +181,7 @@ We open-sourced [MindChat](https://github.com/X-D-Lab/MindChat) and [Sunsimiao](
 
 I initiated and built FateBridge, a deterministic local domain computation engine for agentic harnesses. LLMs often hallucinate on complex calendrical and symbolic rules. FateBridge encodes traditional metaphysics and astrology into verifiable tools with strict input and output contracts, so agents reason from exact results.
 
-The engine exposes **92 MCP tools**{: .key-accent} covering BaZi, Zi Wei Dou Shu, and Western astrology, alongside CLI and REST API interfaces. A unified Tool Catalog, strict schema validation, and a shared execution layer reuse domain services and calculation kernels, returning structured output within response budgets.
+The engine exposes **60+ MCP tools**{: .key-accent} covering BaZi, Zi Wei Dou Shu, and Western astrology, alongside CLI and REST API interfaces. A unified Tool Catalog, strict schema validation, and a shared execution layer reuse domain services and calculation kernels, returning structured output within response budgets.
 
 The calculation kernels handle calendar and solar-term boundaries, time zones, true solar time, and multi-school rule traditions. Algorithmic regression suites, independent reference checks, and cross-interface parity tests verify every calculation so agents can trace each answer to explicit inputs and rule sources.
 
@@ -262,7 +262,7 @@ I co-authored 1 technical book with Tsinghua University Press, published papers 
 
 ## <span class="section-emoji" aria-hidden="true">🎙️</span> Talks & Media {#talks--media}
 
-I have spoken at Apsara Conference, ModelScope, Baidu PaddlePaddle, and Datawhale on multimodal model selection, eval-driven iteration, and agent architecture. Zhejiang TV, Tongyi Lab × ModelScope, ModelBest and OpenBMB, Founder Park, and ScienceNet have also profiled my work on full-duplex embodied interaction, affective intelligence, and product design.
+I have spoken at Apsara Conference, ModelScope, Baidu PaddlePaddle, and Datawhale on multimodal foundation models, eval-driven iteration, and agent architecture. Zhejiang TV, ModelScope, ModelBest and OpenBMB, Founder Park, and ScienceNet have also profiled my work on full-duplex embodied interaction, affective intelligence, and product design.
 
 ### Invited Talks
 
@@ -318,7 +318,7 @@ I have spoken at Apsara Conference, ModelScope, Baidu PaddlePaddle, and Datawhal
 
 ## <span class="section-emoji" aria-hidden="true">🌱</span> Community & Activities {#community--activities}
 
-I work on open-source community building and university AI education. I founded a campus AI group, coordinated a developer network across 7 provinces and 50+ universities in East China, and mentored undergraduates in Peking University's Xin Class.
+I work on open-source community building and university AI education. I founded a campus AI group, led developer relations across 7 provinces and 50+ universities in East China, and mentored undergraduates in Peking University's Xin Class.
 
 <strong class="brand-heading"><span class="brand-mark"><img class="brand-logo" src="/images/logos/pku.png" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async"></span><span>School of Electronics Engineering and Computer Science, Peking University | Industry Mentor, Xin Class (信班) Undergraduate Experimental Program</span></strong><br>
 *February 2025 - August 2025*

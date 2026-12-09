@@ -193,7 +193,7 @@ MindChat 源于我与导师关于家人陪伴的一次讨论，后来发展为�
 
 我发起并开发了 FateBridge，这是一个面向 Agentic Harness 的本地确定性领域计算引擎。大模型在复杂历法和符号推演中容易出错。FateBridge 将传统术数与占星规则编码为具有严格输入输出契约的工具，让智能体基于准确的计算结果生成可溯源的解释。
 
-引擎包含八字、紫微斗数、西方星盘等 **92 个 MCP 工具**{: .key-accent}，同时提供 CLI 与 REST API。系统通过统一的 Tool Catalog、强 Schema 校验和共享执行层复用领域服务与计算内核，输出结构化结果，并支持按 Token 和内容预算裁剪响应。
+引擎包含八字、紫微斗数、西方星盘等 **60+ 个 MCP 工具**{: .key-accent}，同时提供 CLI 与 REST API。系统通过统一的 Tool Catalog、强 Schema 校验和共享执行层复用领域服务与计算内核，输出结构化结果，并支持按 Token 和内容预算裁剪响应。
 
 计算内核处理历法与节气边界、时区与真太阳时换算、规则来源标注以及多流派差异。我们建立了算法回归测试、独立参考对账与跨接口一致性校验，确保智能体的每次推演都能回溯到具体的输入条件和规则出处。
 
@@ -287,7 +287,7 @@ MindChat 源于我与导师关于家人陪伴的一次讨论，后来发展为�
 
 ## <span class="section-emoji" aria-hidden="true">🎙️</span> Talks & Media {#talks--media}
 
-我曾在云栖大会、魔搭社区、百度飞桨与 Datawhale 等平台分享多模态模型选型、评估迭代与 Agent 架构实践。浙江卫视、通义实验室 × 魔搭社区、面壁智能 × OpenBMB、Founder Park 与科学网等媒体曾报道我在全双工交互、情感智能与产品设计上的工作。
+我曾在云栖大会、魔搭社区、百度飞桨与 Datawhale 等平台分享多模态大模型、评估迭代与 Agent 架构实践。浙江卫视、魔搭社区、面壁智能 × OpenBMB、Founder Park 与科学网等媒体曾报道我在全双工交互、情感智能与产品设计上的工作。
 
 ### Invited Talks
 
@@ -344,7 +344,7 @@ MindChat 源于我与导师关于家人陪伴的一次讨论，后来发展为�
 
 ## <span class="section-emoji" aria-hidden="true">🌱</span> Community & Activities {#community--activities}
 
-我长期参与开源社区建设与高校 AI 教育，曾创立校级 AI 社团、负责华东七省 50+ 所高校的开发者网络，并受聘为北京大学本科实验班“信班”企业导师。
+我长期参与开源社区建设与高校 AI 教育，曾创立校级 AI 社团、负责华东七省 50+ 所高校的开发者关系，并受聘为北京大学本科实验班“信班”企业导师。
 
 <strong class="brand-heading"><span class="brand-mark"><img class="brand-logo" src="/images/logos/pku.png" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async"></span><span>北京大学信息科学技术学院 | 本科实验班“信班”企业导师</span></strong><br>
 *2025.02 - 2025.08*
@@ -354,7 +354,7 @@ MindChat 源于我与导师关于家人陪伴的一次讨论，后来发展为�
 *2021.09 - 2022.07*
 {: .role-heading}
 
-* 负责飞桨领航团在华东七省的运营，包括高校拓展、团长选拔、活动策划与项目推进。任期内新增覆盖 50+ 所高校，包括浙江大学、东南大学、上海科技大学、南京航空航天大学、苏州大学、华东理工大学与合肥工业大学。
+* 负责飞桨领航团在华东七省的运营，包括高校拓展、团长选拔、活动策划与项目推进。任期内新增覆盖 50+ 所高校，包括浙江大学、东南大学、上海科技大学、南京航空航天大学、苏州大学、华东理工大学与合肥工业大学等。
 
 <strong class="brand-heading"><span class="brand-mark"><img class="brand-logo" src="/images/logos/paddlepaddle.png" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async"></span><span>[华东理工大学飞桨领航团](https://www.paddlepaddle.org.cn/ppdenavigategroup) | 团长</span></strong><br>
 *2021.04 - 2022.01*
