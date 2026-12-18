@@ -26,7 +26,7 @@ redirect_from:
 
 我的 MBTI 是 INTJ。长期阅读文学让我对人的细微感受保持敏感，这种直觉也直接影响我对情感智能和产品体验的判断。
 
-作为 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Datawhale Member](https://mp.weixin.qq.com/s/_I-aNX1lAPV2_eYoS0w_Bg)</span>、<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/qwen.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Qwen Ambassador</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/pku.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">北京大学信班企业导师</span>，我长期参与开源社区和技术教育。我发起和参与的开源项目累计获得 **GitHub 30,000+ Stars**{: .key-accent}。此外，我合著了 1 部清华大学出版社专著，在 IEEE TIFS 与 TCE 等期刊发表了多篇论文，并通过开源项目、技术课程与[公开演讲](#talks-media)分享工程经验。
+作为 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">[Datawhale Member](https://mp.weixin.qq.com/s/_I-aNX1lAPV2_eYoS0w_Bg)</span>、<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/qwen.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Qwen Ambassador</span>、<span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openbmb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">MiniCPM &amp; OpenBMB</span> 全球大使与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/pku.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">北京大学信班企业导师</span>，我长期参与开源社区和技术教育。我发起和参与的开源项目累计获得 **GitHub 30,000+ Stars**{: .key-accent}。此外，我合著了 1 部清华大学出版社专著，在 IEEE TIFS 与 TCE 等期刊发表了多篇论文，并通过开源项目、技术课程与[公开演讲](#talks-media)分享工程经验。
 
 </section>
 
@@ -36,6 +36,7 @@ redirect_from:
 
 ## <span class="section-emoji" aria-hidden="true">📰</span> News {#news}
 
+* *2026.12* <span class="news-emoji" aria-hidden="true">🌍</span> 入选第二批 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openbmb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">MiniCPM &amp; OpenBMB</span> **全球大使（MiniCPM S2 Ambassador）**{: .key-accent} <span class="media-link">\| 🔏 [证明](/proof/MiniCPM-Ambassador-2026.jpg)</span>。
 * *2026.11* <span class="news-emoji" aria-hidden="true">📺</span> 接受 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/zhejiang-tv.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">浙江卫视</span> 人物专访，分享具身智能与情感交互的工程实践 <span class="media-link">\| 🎬 [视频](http://wap.cztv.com/tv/35/2991249.html)</span>。
 * *2026.08* <span class="news-emoji" aria-hidden="true">🔥</span> 获 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/modelbest.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">面壁智能</span> 与 <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openbmb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenBMB</span> 社区「火种说」专题报道，介绍 **YRobot 全双工全模态桌面陪伴机器人**{: .key-accent}的研发实践 <span class="media-link">\| 📄 [文章](https://mp.weixin.qq.com/s/8pZUlvvhBve3G9CBNt_Q3Q)</span>。
 * *2026.05* <span class="news-emoji" aria-hidden="true">📖</span> 合著专著《LangChain 大模型应用开发：从入门到实践》由**清华大学出版社**{: .key-accent}出版（周涛、薛栋、**颜鑫** 编著）。
@@ -385,7 +386,7 @@ MindChat 源于我与导师关于家人陪伴的一次讨论，后来发展为�
 
 ## <span class="section-emoji" aria-hidden="true">🏅</span> Awards & Honors {#awards--honors}
 
-我曾获得**心言集团 2024 年度唯一总裁特别奖**{: .key-accent}、**2 项国家级竞赛一等奖**{: .key-accent}，以及中国国际大学生创新大赛（原“互联网+”）全国银奖 1 项与铜奖 2 项。我也入选了百度飞桨开发者技术专家（PPDE）、开放原子开源基金会活力开源贡献者、Qwen Ambassador 与百度 AIStudio 年度影响力人物 TOP10。
+我曾获得**心言集团 2024 年度唯一总裁特别奖**{: .key-accent}、**2 项国家级竞赛一等奖**{: .key-accent}，以及中国国际大学生创新大赛（原“互联网+”）全国银奖 1 项与铜奖 2 项。我也入选了 MiniCPM & OpenBMB 全球大使、Qwen Ambassador、百度飞桨开发者技术专家（PPDE）、开放原子开源基金会活力开源贡献者与百度 AIStudio 年度影响力人物 TOP10。
 
 ### Featured Awards
 
@@ -404,6 +405,7 @@ MindChat 源于我与导师关于家人陪伴的一次讨论，后来发展为�
 * <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenI 启智社区</span>首批核心体验官
 * <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/datawhale.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Datawhale 成员</span> <span class="media-link">\| 📄 [文章](https://mp.weixin.qq.com/s/_I-aNX1lAPV2_eYoS0w_Bg)</span>
 * <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/qwen.png" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Qwen Ambassador</span>
+* <span class="brand-token"><img class="brand-logo brand-logo--inline" src="/images/logos/openbmb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">MiniCPM &amp; OpenBMB</span> 全球大使（MiniCPM S2 Ambassador） <span class="media-link">\| 🔏 [证明](/proof/MiniCPM-Ambassador-2026.jpg)</span>
 
 <details class="archive-details" markdown="1">
 <summary>更多竞赛与荣誉</summary>
